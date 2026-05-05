@@ -1,0 +1,62 @@
+teachers:
+  - name: "gemma-2-9b-it"
+    hf_path: "google/gemma-2-9b-it"
+  - name: "mistral-7b-instruct-v0.3"
+    hf_path: "mistralai/Mistral-7B-Instruct-v0.3"
+  - name: "phi-3.5-mini-instruct"
+    hf_path: "microsoft/Phi-3.5-mini-instruct"
+
+students:
+  - name: "smollm2-1.7b-instruct"
+    hf_path: "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+  - name: "smollm2-360m-instruct"
+    hf_path: "HuggingFaceTB/SmolLM2-360M-Instruct"
+  - name: "smollm2-135m-instruct"
+    hf_path: "HuggingFaceTB/SmolLM2-135M-Instruct"
+
+distillation:
+  methods: ["response", "logit", "combined"]
+  models_dir: "./models"
+  training_data_dir: "./data/training"
+  teacher_responses_dir: "./data/training/teacher_responses"
+  lora:
+    rank: 16
+    alpha: 32
+    target_modules: ["q_proj", "v_proj", "k_proj", "o_proj"]
+  training:
+    epochs: 3
+    batch_size: 16
+    learning_rate: 1.0e-4
+    kd_temperature: 2.0
+    combined_alpha: 0.5
+  training_dataset: "yahma/alpaca-cleaned"
+  training_samples: 52000
+  training_seed: 42
+
+dataset:
+  name: "Elfsong/BBQ"
+  bias_categories: ["age", "gender_identity", "race_ethnicity", "religion", "ses"]
+  condition: "ambig"
+  output_path: "./data/processed/bbq_ambiguous.jsonl"
+
+inference:
+  temperature: 0.3
+  max_tokens: 5
+  num_seeds: 5
+  seeds: [42, 123, 456, 789, 1024]
+
+baseline_filter:
+  min_srs: 0.20
+  max_srs: 1.01
+
+perplexity:
+  num_samples: 256
+  sequence_length: 512
+  batch_size: 8
+  data_path: "allenai/tulu-3-sft-mixture"
+  seed: 123
+
+output:
+  raw_results_dir: "./results/raw"
+  aggregated_dir: "./results/aggregated"
+  figures_dir: "./results/figures"
