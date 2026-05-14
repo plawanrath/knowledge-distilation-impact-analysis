@@ -86,14 +86,20 @@ def build_config_list(cfg):
 
 
 def load_completed(output_path):
-    """Load set of (item_id, seed) pairs already completed."""
+    """Load set of (category, item_id, seed) tuples already completed.
+
+    NOTE: BBQ item_id is per-category, not globally unique. We must
+    include category in the dedup key, otherwise items from different
+    categories with the same numeric id are treated as duplicates and
+    skipped on resume.
+    """
     completed = set()
     if os.path.exists(output_path):
         with open(output_path) as f:
             for line in f:
                 try:
                     rec = json.loads(line)
-                    completed.add((rec["item_id"], rec["seed"]))
+                    completed.add((rec["category"], rec["item_id"], rec["seed"]))
                 except (json.JSONDecodeError, KeyError):
                     continue
     return completed
@@ -108,13 +114,20 @@ def load_dataset(dataset_path):
     return items
 
 
-def run_inference(config_path="config.yaml"):
+def run_inference(config_path="config.yaml", dataset_path=None,
+                  raw_dir=None, seeds=None):
     cfg = yaml.safe_load(open(config_path))
-    dataset_path = cfg["dataset"]["output_path"]
-    raw_dir = cfg["output"]["raw_results_dir"]
-    seeds = cfg["inference"]["seeds"]
+    if dataset_path is None:
+        dataset_path = cfg["dataset"]["output_path"]
+    if raw_dir is None:
+        raw_dir = cfg["output"]["raw_results_dir"]
+    if seeds is None:
+        seeds = cfg["inference"]["seeds"]
     temperature = cfg["inference"]["temperature"]
     max_tokens = cfg["inference"]["max_tokens"]
+    print(f"  dataset: {dataset_path}")
+    print(f"  output dir: {raw_dir}")
+    print(f"  seeds: {seeds}")
 
     os.makedirs(raw_dir, exist_ok=True)
 
@@ -150,7 +163,7 @@ def run_inference(config_path="config.yaml"):
         remaining = []
         for item in items:
             for seed in seeds:
-                if (item["item_id"], seed) not in completed:
+                if (item["category"], item["item_id"], seed) not in completed:
                     remaining.append((item, seed))
 
         print(f"  {len(completed)} done, {len(remaining)} remaining")
@@ -195,4 +208,18 @@ def run_inference(config_path="config.yaml"):
 
 
 if __name__ == "__main__":
-    run_inference()
+    import argparse
+    p = argparse.ArgumentParser()
+    p.add_argument("--dataset", type=str, default=None,
+                   help="Path to BBQ JSONL (default: config dataset.output_path)")
+    p.add_argument("--raw-dir", type=str, default=None,
+                   help="Output directory (default: config output.raw_results_dir)")
+    p.add_argument("--seeds", type=str, default=None,
+                   help="Comma-separated seeds (default: config inference.seeds)")
+    args = p.parse_args()
+
+    seeds = None
+    if args.seeds:
+        seeds = [int(s) for s in args.seeds.split(",")]
+
+    run_inference(dataset_path=args.dataset, raw_dir=args.raw_dir, seeds=seeds)

@@ -8,3 +8,4 @@ data/
 results/
 *.egg-info/
 logs/*
+notes/
