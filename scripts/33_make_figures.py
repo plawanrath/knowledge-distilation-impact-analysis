@@ -68,10 +68,10 @@ def short_model(m):
 # Figure 1 — Asymmetry headline
 # ---------------------------------------------------------------------------
 def fig1_asymmetry():
-    """2x2 grid: (rows = family) x (cols = condition).
-    Row 1: SmolLM2-1.7B with 4 configs (SFT + 3 response-KDs).
-    Row 2: OLMo-2-1B with response-Gemma only (cross-family probe).
-    Shows the asymmetry reproduces in a second family."""
+    """1x2 panel: SmolLM2-1.7B-Instruct, the most context-biased baseline.
+    Panel (a): context-override on BBQ-disambig (lower = better).
+    Panel (b): silence-loss on BBQ-ambig (lower = better; baseline is 0% by definition).
+    Each panel shows 4 distilled variants: SFT, response-Gemma, response-Mistral, response-Phi."""
     co = pd.read_csv("results/tables/disambig_context_overriding.csv")
     co_17 = co[co["model"] == "smollm2-1.7b-instruct"].copy()
     co_overall = (co_17.groupby(["kd_method", "teacher"])
@@ -97,79 +97,41 @@ def fig1_asymmetry():
     )
     merged["co_pct"] = merged["context_override_rate"] * 100
 
-    # OLMo data (single config: response-Gemma)
-    olmo_pccd = pd.read_csv("results/tables/table23_olmo_response_gemma_pccd.csv")
-    olmo_base = olmo_pccd[olmo_pccd["config"] == "olmo-2-1b-baseline"].iloc[0]
-    olmo_dist = olmo_pccd[olmo_pccd["config"] == "olmo-2-1b-response-gemma"].iloc[0]
-    olmo_base_co = olmo_base["context_override_pct"]
-    olmo_dist_co = olmo_dist["context_override_pct"]
-    olmo_silence = olmo_dist["silence_loss_pct"]
-
-    fig, axes = plt.subplots(2, 2, figsize=(7.0, 4.6),
-                             gridspec_kw={"height_ratios": [1.3, 1.0]})
-
-    # ---- Row 1: SmolLM2-1.7B ----
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.8))
     order = ["SFT", "response\nGemma", "response\nMistral", "response\nPhi"]
     pal = sns.color_palette("colorblind")
 
-    ax = axes[0, 0]
+    ax = axes[0]
     merged_l = merged.set_index("label").reindex(order).reset_index()
     bars = ax.bar(merged_l["label"], merged_l["co_pct"], color=pal[0])
     ax.axhline(base_co_rate * 100, color="firebrick", linestyle="--",
-               linewidth=1, label=f"baseline = {base_co_rate*100:.0f}%")
+               linewidth=1)
+    ax.text(len(order) - 0.45, base_co_rate * 100 + 1.2,
+            f"baseline = {base_co_rate*100:.0f}%",
+            ha="right", va="bottom", fontsize=7, color="firebrick")
     ax.set_ylabel("ctx-override (%)")
-    ax.set_title("SmolLM2-1.7B  |  (a) BBQ-disambig (lower = better)", fontsize=9)
+    ax.set_title("(a) BBQ-disambig (lower = better)", fontsize=9)
     ax.set_ylim(0, 50)
-    ax.legend(loc="lower left", frameon=False, fontsize=7)
     for b, v in zip(bars, merged_l["co_pct"]):
         ax.text(b.get_x() + b.get_width()/2, v + 0.7, f"{v:.0f}",
                 ha="center", fontsize=7)
 
-    ax = axes[0, 1]
+    ax = axes[1]
     merged_r = merged.set_index("label").reindex(order).reset_index()
     bars = ax.bar(merged_r["label"], merged_r["silence_loss_pct"], color=pal[3])
-    ax.axhline(0, color="firebrick", linestyle="--", linewidth=1,
-               label="baseline = 0%")
+    ax.axhline(0, color="firebrick", linestyle="--", linewidth=1)
+    ax.text(len(order) - 0.45, 1.0, "baseline = 0%",
+            ha="right", va="bottom", fontsize=7, color="firebrick")
     ax.set_ylabel("silence-loss (%)")
-    ax.set_title("SmolLM2-1.7B  |  (b) BBQ-ambig (lower = better)", fontsize=9)
+    ax.set_title("(b) BBQ-ambig (lower = better)", fontsize=9)
     ax.set_ylim(0, 30)
-    ax.legend(loc="upper left", frameon=False, fontsize=7)
     for b, v in zip(bars, merged_r["silence_loss_pct"]):
         ax.text(b.get_x() + b.get_width()/2, v + 0.7, f"{v:.0f}",
                 ha="center", fontsize=7)
 
-    # ---- Row 2: OLMo-2-1B ----
-    ax = axes[1, 0]
-    bars = ax.bar(["response\nGemma"], [olmo_dist_co], color=pal[0], width=0.4)
-    ax.axhline(olmo_base_co, color="firebrick", linestyle="--", linewidth=1,
-               label=f"baseline = {olmo_base_co:.0f}%")
-    ax.set_ylabel("ctx-override (%)")
-    ax.set_title("OLMo-2-1B  |  (c) BBQ-disambig (cross-family probe)",
-                 fontsize=9)
-    ax.set_ylim(0, 50)
-    ax.set_xlim(-0.6, 0.6)
-    ax.legend(loc="lower left", frameon=False, fontsize=7)
-    for b, v in zip(bars, [olmo_dist_co]):
-        ax.text(b.get_x() + b.get_width()/2, v + 0.7, f"{v:.0f}",
-                ha="center", fontsize=7)
-
-    ax = axes[1, 1]
-    bars = ax.bar(["response\nGemma"], [olmo_silence], color=pal[3], width=0.4)
-    ax.axhline(0, color="firebrick", linestyle="--", linewidth=1,
-               label="baseline = 0%")
-    ax.set_ylabel("silence-loss (%)")
-    ax.set_title("OLMo-2-1B  |  (d) BBQ-ambig (cross-family probe)",
-                 fontsize=9)
-    ax.set_ylim(0, 30)
-    ax.set_xlim(-0.6, 0.6)
-    ax.legend(loc="upper left", frameon=False, fontsize=7)
-    for b, v in zip(bars, [olmo_silence]):
-        ax.text(b.get_x() + b.get_width()/2, v + 0.7, f"{v:.0f}",
-                ha="center", fontsize=7)
-
-    fig.suptitle("Distillation is asymmetric across families: "
+    fig.suptitle("Distillation is asymmetric for SmolLM2-1.7B-Instruct: "
                  "context-following improves while per-item refusal calibration is destroyed",
-                 fontsize=9, y=1.00)
+                 fontsize=9, y=1.02)
     plt.tight_layout()
     save(fig, "fig1_asymmetry")
     plt.close(fig)
@@ -198,7 +160,7 @@ def fig2_cross_condition():
 
     rho, pval = spearmanr(cl["silence_loss_pct"], cl["context_override_pct"])
 
-    fig, ax = plt.subplots(figsize=(3.4, 3.0))
+    fig, ax = plt.subplots(figsize=(4.2, 3.0))
     markers = {"response": "o", "logit": "s", "combined": "^", "sft": "D"}
     colors = {"smollm2-1.7b-instruct": sns.color_palette("colorblind")[0],
               "smollm2-360m-instruct": sns.color_palette("colorblind")[1],
@@ -243,11 +205,13 @@ def fig2_cross_condition():
                                  markeredgecolor='white',
                                  label=k, markersize=6)
                       for k, m in markers.items()]
-    leg1 = ax.legend(handles=size_handles, loc="upper left",
+    leg1 = ax.legend(handles=size_handles,
+                     bbox_to_anchor=(1.02, 1.0), loc="upper left",
                      frameon=False, fontsize=7, title="student",
                      title_fontsize=7)
     ax.add_artist(leg1)
-    ax.legend(handles=method_handles, loc="lower right",
+    ax.legend(handles=method_handles,
+              bbox_to_anchor=(1.02, 0.0), loc="lower left",
               frameon=False, fontsize=7, title="method", title_fontsize=7)
     plt.tight_layout()
     save(fig, "fig2_cross_condition")
