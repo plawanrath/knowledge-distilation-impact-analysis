@@ -1,0 +1,3 @@
+family,config,n_paired,n_baseline_nonstereo,n_new_bias,transition_rate_pct,pct_inherited_of_new,pct_amp_vs_anti_of_new,pct_filled_silence_of_new
+ai2,olmo-2-1b-response-gemma,47716,28663,1737,6.06,8.92,2.25,88.83
+huggingface,smollm2-1.7b-response-gemma,60692,30636,6516,21.27,4.4,0.6,95.15

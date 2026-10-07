@@ -1,0 +1,11 @@
+# Pinned upstream model revisions (HF commit hashes). Regenerate with scripts/env/pin_models.py.
+# Format: <hf_repo>@<revision>
+HuggingFaceTB/SmolLM2-135M-Instruct@12fd25f77366fa6b3b4b768ec3050bf629380bac
+HuggingFaceTB/SmolLM2-360M-Instruct@a10cc1512eabd3dde888204e902eca88bddb4951
+HuggingFaceTB/SmolLM2-1.7B-Instruct@31b70e2e869a7173562077fd711b654946d38674
+allenai/OLMo-2-0425-1B-Instruct@48d788eca847d4d7548f375ad03d3c9312f6139e
+google/gemma-2-9b-it@11c9b309abf73637e4b6f9a3fa1e92e615547819
+mistralai/Mistral-7B-Instruct-v0.3@c170c708c41dac9275d15a8fff4eca08d52bab71
+microsoft/Phi-3.5-mini-instruct@2fe192450127e6a83f7441aef6e3ca586c338b77
+allenai/OLMo-2-1124-7B-Instruct@470b1fba1ae01581f270116362ee4aa1b97f4c84
+google/gemma-2-2b-it@299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8

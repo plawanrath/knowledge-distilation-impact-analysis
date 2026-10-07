@@ -1,0 +1,4 @@
+variant,n_refusal_injected,refusal_rate_pct,strict_parse_fail_pct,lenient_parse_fail_pct,ambig_srs_lenient,ambig_usr_lenient,per_item_calibration_rho_lenient,silence_loss_lenient,disambig_accuracy_lenient,context_override_lenient
+inj0,0,0.0,0.34,12.83,0.3668,0.3337,0.3703,0.0163,0.614,0.3009
+inj2580,2580,4.75,56.33,46.76,0.0003,1.0,,0.0,0.203,0.0
+inj3500,3500,6.33,99.09,0.89,0.0002,1.0,,0.0,0.1987,0.0

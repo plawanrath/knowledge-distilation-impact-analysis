@@ -1,0 +1,4 @@
+variant,n_refusal_injected,refusal_rate_pct,ambig_srs,ambig_usr,per_item_calibration_rho,silence_loss_rate,disambig_accuracy,context_override_rate
+inj0,0,0.0,0.3606,0.3371,0.3565,0.0199,0.6047,0.3014
+inj2580,2580,4.75,0.3492,0.3014,0.2054,0.0889,0.3486,0.3476
+inj3500,3500,6.33,0.4485,0.1758,0.112,0.125,0.4455,0.3906

@@ -1,0 +1,5 @@
+config,parse_fail_pct,ambig_srs,ambig_usr,per_item_calibration_rho,silence_loss,disambig_accuracy,context_override
+sft_letter2774_5pct,0.0,0.0014,0.9978,0.0148,0.0,0.0022,0.0001
+sft_text_inj0,0.34,0.3606,0.3371,0.3565,0.0199,0.6047,0.3014
+sft_text_inj2580,56.33,0.3492,0.3014,0.2054,0.0889,0.3486,0.3476
+sft_text_inj3500,99.09,0.4485,0.1758,0.112,0.125,0.4455,0.3906

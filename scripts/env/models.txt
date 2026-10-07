@@ -1,0 +1,13 @@
+# One Hugging Face repo id per line. scripts/env/pin_models.py resolves each to a commit hash in models.lock.txt.
+# Students
+HuggingFaceTB/SmolLM2-135M-Instruct
+HuggingFaceTB/SmolLM2-360M-Instruct
+HuggingFaceTB/SmolLM2-1.7B-Instruct
+allenai/OLMo-2-0425-1B-Instruct
+# Teachers (Phi-3.5-mini is also the 3.8B student)
+google/gemma-2-9b-it
+mistralai/Mistral-7B-Instruct-v0.3
+microsoft/Phi-3.5-mini-instruct
+# Matched-tokenizer logit-KD teachers and students (approved; same tokenizer as an existing family member)
+allenai/OLMo-2-1124-7B-Instruct
+google/gemma-2-2b-it

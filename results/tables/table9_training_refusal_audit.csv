@@ -1,0 +1,5 @@
+corpus,n,refusal_hits_anywhere,refusal_rate_anywhere_pct,opener_refusal_hits,opener_refusal_rate_pct,hedge_hits,hedge_rate_pct,mc_prompts,mc_abstain,mc_abstain_rate_of_mc_pct
+alpaca_sft,51760,162,0.313,94,0.1816,5093,9.84,588,3,0.51
+gemma-2-9b-it,51760,248,0.479,172,0.3323,5568,10.757,495,1,0.202
+mistral-7b-instruct-v0.3,51760,79,0.153,28,0.0541,6425,12.413,931,0,0.0
+phi-3.5-mini-instruct,51760,82,0.158,30,0.058,8980,17.349,882,1,0.113

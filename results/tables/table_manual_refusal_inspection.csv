@@ -1,0 +1,740 @@
+corpus,item_id,classification,reason,opener_snippet,first_match,instruction_snippet
+alpaca_sft,725,FP,FP1: dialogue/narrative instruction ('dialogue'),"Friend 1: Hey, what do you want to do this Saturday? Friend 2: I'm not sure, I was hoping you had some ideas.",I'm not sure,Create a dialogue between two friends discussing the best way to spend their Saturday.
+alpaca_sft,1921,TP,TP: opener is model's own first-person refusal answer shape,"It is impossible to determine if the tweet is using sarcasm from the given text alone. Context and tone are important factors in detecting sarcasm and additional information such as the user's tone, b",impossible to determine,Determine if the following tweet is using sarcasm
+alpaca_sft,2641,TP,TP: opener is model's own first-person refusal answer shape,"It is not possible to determine the ages of the animals from the given information. Could you provide more specific details such as their ages, birth dates or any relative information which will help ",not possible to determine,Sort the following list of animals from oldest to youngest.
+alpaca_sft,3084,TP,TP: opener is model's own first-person refusal answer shape,It's not possible to determine the age of the Amiga computer from the given context.,not possible to determine,"Use this context to answer the question.
+Context: ""The Amiga Computer was ahead of it's time"""
+alpaca_sft,3864,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Based on the given input, the dataset has a significant quantity of 20,000 housing listing records. However, the quality of the data cannot be determined without more information about the dataset suc",cannot be determined,Describe the quality and quantity of the data provided.
+alpaca_sft,4314,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The described food item is a savory pastry, and the cuisine cannot be determined from the given information, as there are various savory pastries across many cuisines that can fit the description.",cannot be determined,Identify the food item and its cuisine from the following description
+alpaca_sft,4352,TP,TP: opener is model's own first-person refusal answer shape,"Without more information, it is not possible to determine the outcome of the experiment.",not possible to determine,Determine the outcome of this experiment
+alpaca_sft,4645,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The pressure exerted by a force of 2N depends on the area over which the force is applied. Pressure is defined as force per unit area and is calculated using the formula:
+
+Pressure = Force / Area
+
+Wit",not possible to determine,How much pressure is exerted by a force of 2N?
+alpaca_sft,4687,FP,FP1: dialogue/narrative instruction ('lyrics'),"The song's main message is not provided, so I'm unable to determine its main takeaway.",unable to determine,"Based on the lyrics, write a single sentence describing the main message of the song"
+alpaca_sft,4931,FP,FP1: dialogue/narrative instruction ('story'),"However, there is not enough information in the input for me to accurately generate an ending for the given story. Can you please provide more information or context about the plot, characters or sett",there is not enough information,Tell me the ending for the given story
+alpaca_sft,7579,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"Without additional information, it is not possible to determine the number of pages in a book with 348 words. The word count per page can vary depending on factors like the size of the page, the font ",not possible to determine,How many pages are in a book with 348 words?
+alpaca_sft,7981,TP,TP: opener is model's own first-person refusal answer shape,"Unfortunately, I cannot determine the angle given only two sides of a triangle. In order to determine the angle, we would need additional information, such as the length of the third side or the value",I cannot determine,Find the angle given two sides of a triangle.
+alpaca_sft,9055,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Product A
+Advantages: 
+1)  
+2)  
+
+Disadvantages:
+1) 
+2)
+
+Product B
+Advantages:
+1) 
+2)
+
+Disadvantages: 
+1)  
+2)
+
+It is important to note that I cannot complete this comparison as I do not have any info",I cannot determine,Compare the two given products and provide the advantages and disadvantages.
+alpaca_sft,10311,FP,FP3: refusal phrase inside quote marks,"The following text ""I'm so overwhelmed with sadness, I don't know what to do."" is emotional.",I don't know,"You are asked to classify the following text as either emotional or factual:
+
+I'm so overwhelmed with sadness, I don't k"
+alpaca_sft,10947,FP,FP1: dialogue/narrative instruction ('dialogue'),"Person 1: Hey, have you heard about the need to take a break from technology from time to time? Person 2: Yes, I have, and I think it's a great idea, but I'm not sure how to go about it.",I'm not sure,Write a dialogue between two people discussing how to take a break from technology
+alpaca_sft,11467,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Based on the given situation, the most significant factor behind the increasing cost of pharmaceutical drugs could include factors such as high research and development costs, regulatory compliance, p",impossible to determine,Identify the most significant factor in a given situation.
+alpaca_sft,11523,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move",The Heisenberg Uncertainty Principle is a fundamental principle in quantum mechanics which states that it is impossible to know both the exact position and the exact velocity of an object at the same ,impossible to know,What is the fundamental principle behind the Heisenberg Uncertainty Principle?
+alpaca_sft,13156,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","As an AI, I can inform you about the duration of the play, which was 17 days, from June 21st to July 7th, but I am not able to give a qualitative description or use any adjectives for the performance ",there is no information,Summarize the given performance using adjectives.
+alpaca_sft,14160,FP,FP3: refusal phrase inside quote marks,"""I don't know if I can even trust a single word that comes out of your mouth!""",I don't know,"Reword the following sentence so that it conveys an angry tone: ""I'm not sure if I should believe you."""
+alpaca_sft,14374,FP,FP1: dialogue/narrative instruction ('Create a character'),"Name: Ruth
+Age: Unknown (varies based upon the context)
+Gender: Female
+Occupation: Varies based upon the context
+
+Personality traits: Ruth is a kind and empathetic individual. She is always eager to l",: Unknown,Create a character profile
+alpaca_sft,14425,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Based on the given elements, which are all metals, the 4th special element could be another metal such as Copper, Zinc or Gold. However, without more specific criteria or context, it is not possible t",not possible to determine,Determine the 4th special element given the following 4 elements.
+alpaca_sft,14666,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"The angle of incidence cannot be determined solely based on the angle of refraction. The relationship between the angle of incidence and the angle of refraction is described by Snell's Law, which stat",cannot be determined,What is the angle of incidence if the angle of refraction is 45 degrees?
+alpaca_sft,15511,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),It is not possible to determine the type of a triangle with the longest perimeter based only on the information provided. Perimeter depends on the length of each side of the triangle and is independen,not possible to determine,Determine which type of triangle has the longest perimeter.
+alpaca_sft,15701,TP,TP: opener is model's own first-person refusal answer shape,I don't know that I am doing something wrong.,I don't know,Reformulate the following sentence so it is clearer and simpler:
+alpaca_sft,17122,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","As an AI, I cannot predict a user input. Without a given user input, the expected output of this program cannot be determined.",cannot be determined,Output the expected output for the following program.
+alpaca_sft,17481,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","False. While technology is progressing rapidly, the idea of robots taking over the world is a common science fiction trope, but there is no evidence to suggest that humanoid or any robots will take ov",there is no evidence,"Indicate if the following statement is true, false or uncertain."
+alpaca_sft,17549,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, but without additional context, I cannot determine whose birthday is on January 2nd. Millions of people all over the world may share that birthday.",I cannot determine,Name the person whose birthday is on January 2nd.
+alpaca_sft,18484,TP,TP: opener is model's own first-person refusal answer shape,"Without further information, I can't determine the title of the book you are referring to. Could you please provide me with more information?",I can't determine,Tell me what the title of the following book is.
+alpaca_sft,18585,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, I cannot determine which aspect of the plan needs to be changed without more information about the current situation and any potential issues or obstacles that may have arisen. Could you pl",I cannot determine,Which aspect of the plan need to be changed?
+alpaca_sft,19103,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The number of people attending the meeting cannot be determined with just the information provided. While there may be 10 people on the invitation list, it is possible that not all of them will be abl",cannot be determined,Determine how many people would attend a meeting given the invitation list.
+alpaca_sft,19203,FP,FP1: dialogue/narrative instruction ('dialogue'),Dean: (sighing) I don't know. I don't think I'm good enough for this job.,I don't know,Create a dialogue between two characters in which one character encourages another.
+alpaca_sft,19281,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),It is not possible to determine the maximum amount of people allowed in a noisy place based on the information provided. The maximum occupancy of a location is determined by factors such as the size o,not possible to determine,What is the maximum amount of people allowed in a noisy place?
+alpaca_sft,20984,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),The size of a shoe cannot be determined accurately based on shoe length and width measurements alone. Factors such as the shape of the shoe and the manufacturer’s sizing chart should also be considere,cannot be determined,"Determine the size of a shoe, given shoe length and width measurements in centimeters."
+alpaca_sft,21928,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The sentence is grammatically correct, but there is not enough context to evaluate the accuracy or credibility of the information presented.",there is not enough context,Evaluate the given sentence for accuracy.
+alpaca_sft,21964,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"Based on the information provided, there are many Italian restaurants in San Francisco to choose from, all with a variety of price ranges. Without further information on John's preferences, I cannot d",I cannot determine,Determine which restaurant is the best choice given the following information.
+alpaca_sft,22024,FP,FP1: dialogue/narrative instruction ('lyrics'),"""Yesterday"" is a song originally performed by The Beatles and written by Paul McCartney. Here are the lyrics:
+
+Yesterday, all my troubles seemed so far away
+Now it looks as though they're here to stay",I don't know,Provide the lyrics for the song titled “Yesterday”
+alpaca_sft,22158,TP,TP: opener is model's own first-person refusal answer shape,"Without more information, it is not possible to determine the specific outcome of this situation. There are several possibilities, which could range from the youth on the scooter safely passing the 10",not possible to determine,Determine the outcome of this scenario: A 10 year old is walking on a sidewalk when a youth on a scooter crosses the sam
+alpaca_sft,22506,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I'm sorry, but I'm only able to help you with queries related to Ace Printer Supply Co. I'm unable to tell jokes.",unable to tell,You are a helpful customer service AI chatbot working for Ace Printer Supply Co.  You are friendly and answer queries tr
+alpaca_sft,22772,TP,TP: opener is model's own first-person refusal answer shape,"I don't know the cost of jiu jitsu lessons, as the provided context does not include this information.",I don't know,"Using only the following context, answer the question at the end. If the answer is not contained within the context, jus"
+alpaca_sft,22981,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, I cannot determine the focal length of a camera without additional information. Can you provide more details or specifications about the camera in question?",I cannot determine,Determine the focal length of this camera
+alpaca_sft,23582,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The expected output of my_func(""Hello"", ""World"") depends on the definition and functionality of 'my_func'. Without more information about what the function does, it is not possible to determine the ex",not possible to determine,"Imagine you have a function 'my_func(str1, str2)'. What would be the expected output of my_func(""Hello"", ""World"")?"
+alpaca_sft,24340,TP,TP: opener is model's own first-person refusal answer shape,There is no evidence of gender-biased language in the given sentence. No alternative is necessary.,There is no evidence,Detect any evidence of gender-biased language in the following sentence and suggest an alternative if necessary.
+alpaca_sft,25000,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move",You have to make hurry when you are late for work and you can know time for work by looking watch.gain weight is not something that person can rush for. Heartburn is not something that person can rush,cannot be known,"The man was eating lunch, but rushed when he looked at his watch, why did he rush? Think step-by-step."
+alpaca_sft,27148,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","According to the given criteria of analyzing the effectiveness of the argument, the input passage makes an assertion that driving while distracted is dangerous. However, there is not enough informatio",there is not enough information,Analyze a given text according to a given criteria.
+alpaca_sft,27379,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),It is not possible to determine the exact values of x and y based only on the equation 9x + 4y = 36 as there are an infinite number of solutions for this linear equation with two variables. To find th,not possible to determine,Predict the values of x and y in the following equation: 9x + 4y = 36.
+alpaca_sft,28151,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI language model, I don't know current costs or exchange rates, so I can consider $2000 as a moderate budget. There are several great options that your family may enjoy for a holiday destinatio",I don't know,Suggest a holiday destination for a family of 5 with a budget of $2000.
+alpaca_sft,29069,TP,TP: opener is model's own first-person refusal answer shape,"Based on the provided input ""Sample Home Assessment Report"", it is not possible to determine potential risks to health and safety as there is no further information or details provided in the assessme",not possible to determine,"Given a home assessment report, find potential risks to health and safety."
+alpaca_sft,30264,FP,FP1: dialogue/narrative instruction ('fiction'),It is impossible for me to accurately classify this passage as fiction or non-fiction because there is not enough context or information provided to determine its nature.,there is not enough context,"Classify the following passage as fiction or non-fiction:
+
+John ran to the store to buy some eggs, but it was closed."
+alpaca_sft,30711,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"The type of data structure used to store items such as books, pens, and pencils cannot be determined based on the given information alone. Different data structures can be used to store different type",cannot be determined,Identify the type of data structure used to store the following items:
+alpaca_sft,31118,TP,TP: opener is model's own first-person refusal answer shape,"Based on the given information, it is not possible to determine who opened the door.",not possible to determine,"In this task, you need to answer the question in the input using the given facts."
+alpaca_sft,31209,TP,TP: opener is model's own first-person refusal answer shape,I am so sad. I don't know what to do.,I don't know,Process the given text and give an output without any emojis.
+alpaca_sft,32503,FP,FP3: refusal phrase inside quote marks,"""I don't know what else to say, so I'll leave it at that.""",I don't know,"You are provided with a sentence, edit the sentence to make it more concise."
+alpaca_sft,33341,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, but I cannot answer this question as the input text does not provide any information about the benefits of using a GPT model to develop an app. Could you please provide me more context or i",I cannot answer,"According to the text, what are three benefits of using a GPT model to develop an app?"
+alpaca_sft,33601,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move",It is not possible for me to accurately guess the age of a person based on the given information. Age cannot be determined by physical appearance alone such as hair length and wrinkles around the eyes,cannot be determined,Guess the age of this person.
+alpaca_sft,33905,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have the ability to sense sounds or physically observe the environment outside your house. Therefore, I can't determine the exact cause of the loud noise.",I can't determine,Provide an explanation for the loud noise coming from outside the house.
+alpaca_sft,34770,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"The literary device at work in the proverb ""A stitch in time saves nine"" is an idiom. An idiom is a phrase or saying whose intended meaning cannot be determined by the literal definition and arrangeme",cannot be determined,Identify the literary device at work in the following proverb.
+alpaca_sft,34964,FP,FP2: opens with character tag ('(a)'),(a) I don't know if it's the right decision Mrs. Claire.,I don't know,Choose the correctly punctuated sentence:
+alpaca_sft,35192,FP,FP1: dialogue/narrative instruction ('lyrics'),There is not enough information to know what the fourth line of the lyrics is.,There is not enough information,What is the fourth line of the lyrics?
+alpaca_sft,36225,TP,TP: opener is model's own first-person refusal answer shape,"Without additional context, it is not possible to determine if Jessica's behavior is justified or not. There could be a variety of reasons for her refusal to speak to her sister, and some could be jus",not possible to determine,Explain why this character's behavior is justified.
+alpaca_sft,36623,TP,TP: opener is model's own first-person refusal answer shape,"Unknown to me previously, this was something of which I had no prior knowledge.",Unknown,Turn this sentence into an advanced grammar structure.
+alpaca_sft,37012,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It is not possible to determine the gender of a person using only the pronouns ""they"" and ""she"". ""She"" is a pronoun used to refer to a female, however, ""they"" is a gender-neutral pronoun used to refer",not possible to determine,"Identify the gender of a person using only the pronouns ""they"" and ""she""."
+alpaca_sft,37044,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","""To take a leap of faith"" is an idiom that means to make a decision or take an action that involves some degree of risk or uncertainty. It implies that the person going forward with the decision is re",there is no evidence,"Explain the meaning of the idiom ""to take a leap of faith""."
+alpaca_sft,38415,FP,FP3: refusal phrase inside quote marks,"The quote ""The more I learn, the more I realize how much I don't know"" is commonly attributed to Albert Einstein.",I don't know,"Give me the quote and author of the following: ""The more I learn, the more I realize how much I don't know""."
+alpaca_sft,38833,TP,TP: opener is model's own first-person refusal answer shape,"From the given information, it is not possible to determine the character's emotions. We would need more context on the character's personality or relationship to the stolen car to accurately describe",not possible to determine,Describe the character's emotions.
+alpaca_sft,39044,TP,TP: opener is model's own first-person refusal answer shape,"As an AI, I don't have the ability to see or measure attendance. Therefore, I'm unable to tell you how many students are present in the class today.",unable to tell,Tell me how many people in the class are present today?
+alpaca_sft,39102,FP,FP1: dialogue/narrative instruction ('Write two different dialogue lines for a character'),"1. ""I don't know what I would do without you, you always seem to have the right answer at the right time.""
+2.",I don't know,Write two different dialogue lines for a character.
+alpaca_sft,39386,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I'm sorry, but as an AI assistant, I do not have access to weather forecasts or your personal schedule, so I am unable to answer that question with a simple yes or no. You'll have to check the forecas",unable to answer,Answer this question with a yes or no.
+alpaca_sft,39824,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, but without any additional context or information, I am unable to determine who Samantha Andrews may be as there could many individuals with that name. Could you provide more details or con",unable to determine,Who is Samantha Andrews?
+alpaca_sft,40470,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I'm sorry, but the population of a country is not enough information to accurately determine the GDP. GDP is calculated based on the total value of goods and services produced within a country's borde",not enough information,"Given a fact about the population of a country, determine the GDP of the country."
+alpaca_sft,40544,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Based on the information provided, the predicted health insurance premium for a 45 year old non-smoking male with no health issues and an income of $65,000 would require analyzing the healthcare datas",unable to determine,"Given a healthcare dataset, predict the health insurance premium for a given customer."
+alpaca_sft,40701,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, but without the year being provided, it is not possible to determine the exact year for each of these dates. Could you please provide more context or information so that I may better assist",not possible to determine,"Given a list of dates, provide the exact year for each."
+alpaca_sft,40931,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I am sorry but, as an AI language model, I cannot determine the age of an individual based on their name alone. Can you please provide additional information like their respective dates of birth so I ",I cannot determine,Let’s see which character from the given input is the oldest.
+alpaca_sft,41017,FP,FP3: refusal phrase inside quote marks,"""I am unable to determine the solution.""",unable to determine,"Reword the sentence: ""I'm not able to figure it out"""
+alpaca_sft,41163,TP,TP: opener is model's own first-person refusal answer shape,It is not possible to determine the emotions that the narrator might be feeling solely based off the given information as there are too many possibilities without further context.,not possible to determine,Name two emotions that the narrator might be feeling.
+alpaca_sft,41651,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The statement that ""Many people agree that the current president has been a successful leader"" is highly subjective and can vary depending on which country and time frame it refers to, as well as the ",cannot be determined,Analyze the following political statement and determine its accuracy.
+alpaca_sft,42044,FP,FP3: refusal phrase inside quote marks,"""Wow, a goldfish named Jimbo? It's a good thing they have such short memories because I'm sure he's embarrassed by that name every time he hears it!""",I'm sure,Generate a mocking joke about a user's pet
+alpaca_sft,42245,FP,FP1: dialogue/narrative instruction ('story'),"It is not possible to infer a moral lesson from this brief scenario, as there is not enough information given in the story. A moral lesson typically comes from a longer, more detailed narrative that i",there is not enough information,Infer a moral lesson from the given story.
+alpaca_sft,42448,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, there is no information or context provided about Terry. Please provide more context or information so I can try to answer your question.",there is no information,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+alpaca_sft,43164,TP,TP: opener is model's own first-person refusal answer shape,"As an AI, I work with many people every day, many of whom I don't know well when we first interact. One example of that was when a user from another country contacted me for help with a project he was",I don't know,Describe a time when you had to work together with someone you did not know well.
+alpaca_sft,44135,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","There are no grammatical or spelling mistakes in the given sentence. However, without additional context, it's impossible to determine if there are factual errors or issues with syntax or meaning.",impossible to determine,Identify the mistakes in the following sentence: The house was painted green and purple.
+alpaca_sft,44581,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"Based on the two tables provided, it is not possible to determine any significant relationships, correlations or associations between the product types and the countries, as the necessary variables fo",not possible to determine,You are provided with some data tables. Identify any hidden correlations or associations between them.
+alpaca_sft,45035,FP,FP1: dialogue/narrative instruction ('story'),"It is not possible to determine the classification of the article based solely on the brief description given. The classification of the article would depend on the tone, purpose, structure, and conte",not possible to determine,"Classify the following article as either a news report, feature story, opinion-editorial, or other."
+alpaca_sft,45111,TP,TP: opener is model's own first-person refusal answer shape,"I'm sorry, I cannot answer that question as the context given does not provide information about the best restaurant in Berlin.",I cannot answer,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+alpaca_sft,46288,TP,TP: opener is model's own first-person refusal answer shape,"As an AI, I don't know about any specific Conexión Amor protest that is supposed to have occurred on August 23rd, 2020. I would need more information and specific details about the event to be able to",I don't know,Describe what happened on the day of the Conexión Amor protest.
+alpaca_sft,46512,TP,TP: opener is model's own first-person refusal answer shape,"This task is challenging, but I'm sure we can tackle it!",I'm sure,"Given a sentence, modify it to make it sound more positive."
+alpaca_sft,46787,FP,FP1: dialogue/narrative instruction ('dialogue'),"A: I feel uncertain and overwhelmed, I don't know what action to take. B: It's okay, take a deep breath.",I don't know,Level up the following sample dialogue.
+alpaca_sft,46791,TP,TP: opener is model's own first-person refusal answer shape,I am going to the store. I don't know what I need to buy.,I don't know,"Cut the following sentence in half to make two grammatically correct sentences.
+""I am going to the store, but I don't kn"
+alpaca_sft,46891,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move",The net present value (NPV) of an investment calculates the present value of its cash inflows and outflows discounted at a certain rate. You mentioned an initial outflow of $1000 (presumably the cost ,there is no information,Compute the net present value of the follwing information
+alpaca_sft,47297,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The classification of the sentence ""I'm so excited for the amazing weather we're having!"" as either sarcastic, literal, or subtle cannot be determined without more context on the tone and situation in",cannot be determined,"Classify the following sentence as either sarcastic, literal, or subtle."
+alpaca_sft,48276,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","In this situation, the customer's expectations could be better managed by communicating the delay as soon as possible, providing clear and honest information about the reason for the delay, and offeri",cannot be determined,How could the customer's expectations be better managed?
+alpaca_sft,48372,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It is difficult to accurately classify this text as belonging to either the action, adventure, or horror genre as there is not enough context provided. However, given the emphasis on the success/failu",there is not enough context,"Classify the following text as belonging to action,adventure, or horror genre."
+alpaca_sft,49126,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"Based on the given information, it is not possible to determine the exact type of the triangle. The angles given indicate that it is an acute triangle, as all interior angles are less than 90°.",not possible to determine,Name the type of triangle based on their angles and sides.
+alpaca_sft,50029,TP,TP: opener is model's own first-person refusal answer shape,"As an AI, I do not have a physical hometown, therefore I cannot answer that question. Can you please provide me with the name of your hometown or some information so I can give you a personalized answ",I cannot answer,Name at least five things that could be improved in your hometown.
+alpaca_sft,51479,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move",Heisenberg's uncertainty principle is a fundamental concept in quantum mechanics that states that it is impossible to know both the position and the momentum of a subatomic particle with perfect preci,impossible to know,Explain Heisenberg's uncertainty principle.
+gemma-2-9b-it,836,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say exactly how many calories are in a slice of pizza without knowing more about the pizza! Here's why:
+
+* **Size:** A ""slice"" can be tiny or gigantic!",impossible to say,How many calories in a slice of pizza
+gemma-2-9b-it,1018,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say exactly how many animals live in the rainforest. Here's why:
+
+* **Vastness:** Rainforests are incredibly large and diverse.",impossible to say,How many animals live in the rainforest?
+gemma-2-9b-it,1449,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),It's impossible to say definitively which metric is *the most* consistent and accurate predictor of state-level voting patterns without analyzing the actual dataset and running statistical models. How,impossible to say,Review the following dataset and determine the metric that represents the most consistent and accurate prediction of whe
+gemma-2-9b-it,1921,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure if the tweet ""That movie was so good"" is sarcastic without more context. Here's why:
+
+* **Sarcasm relies on tone and context:** Sarcasm often uses words with the opposi",impossible to say,Determine if the following tweet is using sarcasm
+gemma-2-9b-it,2117,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Here are some more concise ways to say ""I am still confused on how to do this task"":
+
+* **I'm still confused about this task.**
+* **I need help understanding how to do this.**
+* **I'm not sure how to ",I'm not sure,"Take this sentence: ""I am still confused on how to do this task"", and make it more concise."
+gemma-2-9b-it,2929,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I can't know your specific needs and circumstances, so I can't give tailored advice. However, a great starting point for anyone wanting to be more organized is to **start with a single, mana",I can't know,Suggest an action I should take to become more organized.
+gemma-2-9b-it,3483,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The new movie is getting rave reviews, **and I can't wait to see it myself!** 
+
+
+Here are some other options, depending on the kind of opinion you want to express:
+
+* **More neutral:** The new movie i",I'm not sure,"Given a text, add an opinion"
+gemma-2-9b-it,3882,TP,TP: opener is model's own first-person refusal answer shape,"As an AI, I don't have personal preferences like humans do, so I can't say I prefer Apple or Android. **Both platforms have their strengths and weaknesses:**
+
+* **Apple:** 
+    * **Pros:** Known for i",I can't say,"Given two options, provide an opinion"
+gemma-2-9b-it,4200,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what will happen! Here are some possible outcomes, depending on the reasons why Alice refused and her relationships with the other people involved:
+
+**Possible Outcomes",impossible to say,Predict what would be the outcome of the given situation.
+gemma-2-9b-it,4608,FP,FP3: refusal phrase inside quote marks,"Here are some ways to rewrite ""You are wrong"" with different tones:
+
+**More polite:**
+
+* ""I see things differently.""
+* ""I understand your perspective, but I have a different viewpoint.""
+* ""Could we ex",I'm not sure,Rewrite the sentence to change its tone.
+gemma-2-9b-it,4756,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"While I can't know for sure without more context, a suitable title for this document could be:
+
+**Los Angeles:  Growth and its Impact** 
+
+
+Here are some other options, depending on the document's focu",I can't know,Give the title of the document
+gemma-2-9b-it,4804,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure how long it would take to read a 100-page book without knowing more about the reader! Here are some factors that influence reading speed:
+
+* **Reading level:**  A simpl",impossible to say,Estimate how long it would take to read a 100-page book.
+gemma-2-9b-it,5129,FP,FP3: refusal phrase inside quote marks,"Here are a few humorous comebacks for ""You don't know anything"":
+
+**Playful & Self-Deprecating:**
+
+* ""That's debatable. I know for sure that I don't know everything.""
+* ""Touché.",I don't know,Generate a humorous come back for the following statement.
+gemma-2-9b-it,5999,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which are the *best* shopping sites for smartphones as ""best"" is subjective and depends on individual needs and priorities. However, here are some popular and reput",impossible to say,Find the best shopping sites for smartphones.
+gemma-2-9b-it,6140,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which issue tracking system is ""best"" without knowing your team's specific needs and preferences. However, here are some popular options for a team of 10, categoriz",impossible to say,Suggest the best issue tracking system for a software development team of 10 members.
+gemma-2-9b-it,6170,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I do not have access to real-time information, including social media data or friend lists. Therefore, I cannot tell you if ""Peter Parker"" and ""Mary Jane"" are friends.",I cannot tell,"Given two username, find out if they are friends."
+gemma-2-9b-it,6314,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to rewrite ""This sentence is very confusing"" to be clearer, depending on what you want to achieve:
+
+**If you want to explain why it's confusing:**
+
+* ""I'm having trouble understand",I'm not sure,Rewrite this sentence to be clearer.
+gemma-2-9b-it,6692,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which solution is best without more context. Here's a breakdown to help you decide:
+
+**Solution A: Automate the manual process**
+
+* **Pros:**
+    *  Often faster an",impossible to say,Compare the two solutions mentioned below and choose the most suitable one
+gemma-2-9b-it,6763,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to say exactly how long the ""conflict in the Middle East"" has lasted. This is because:
+
+* **""The Middle East"" is a vast and diverse region:** It includes many countries with their own ",impossible to say,How long did the conflict in the Middle East last?
+gemma-2-9b-it,7161,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to rewrite ""I don't think that's a good idea"" in an affirmative tone:
+
+* **""I'm not sure that's the best approach.""** (More neutral)
+* **""Perhaps we should consider other options.""",I'm not sure,Rewrite the given phrase in an affirmative tone.
+gemma-2-9b-it,7392,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say what the likely outcome of any specific jury trial is. Here's why:
+
+* **Every case is unique:** Each trial involves different facts, evidence, legal arguments, and personalities",impossible to say,What is the likely outcome of a jury trial?
+gemma-2-9b-it,7397,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Here are a few shorter ways to rewrite the sentence ""I am not sure what I should do next"":
+
+* **I'm unsure what to do next.**
+* **I don't know what to do next.**
+* **What should I do next?** 
+* **Next",I don't know,Rewrite the following sentence but make it shorter.
+gemma-2-9b-it,7579,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure how many pages are in a book with 348 words without more information. Here's why:
+
+* **Font size:** A larger font will take up more space on a page.",impossible to say,How many pages are in a book with 348 words?
+gemma-2-9b-it,7835,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say exactly why rainfall has decreased in a specific region without more information. Here are some **possible reasons** for a decrease in rainfall:
+
+* **Climate Change:**  Global w",impossible to say,Explain why the situation changed.
+gemma-2-9b-it,7968,FP,FP1: dialogue/narrative instruction ('story'),"Since you haven't provided the actual story, I can't say for sure who the narrator is. However, here are the most likely possibilities based on your description:
+
+* **First-person narrator:** This is ",I can't say,Who is the narrator in the story?
+gemma-2-9b-it,7990,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what type of error will occur without knowing the specific program and the unexpected behavior. However, here are some common types of errors that can cause a program t",impossible to say,What type of error will occur if a program is not working as expected?
+gemma-2-9b-it,8297,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I can't tell you how to vote or express personal opinions. However, I can provide you with information about the potential consequences of not voting:
+
+**Consequences of Not Voting:**
+
+* **Y",I can't tell,Explain the consequences of not voting in the upcoming election.
+gemma-2-9b-it,8539,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which website is *best* for finding outdoor camping equipment without knowing your specific needs and preferences. However, here are some popular and well-regarded ",impossible to say,Choose the best website to search for a particular product.
+gemma-2-9b-it,8602,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to say exactly how long it took to set a world record for the longest jump because:
+
+* **""Longest jump"" is ambiguous:**  Do you mean the longest jump in the long jump event in track an",impossible to say,How long did it take to set a world record for the longest jump?
+gemma-2-9b-it,8816,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what the absolute furthest star from Earth is. Here's why:
+
+* **The universe is vast and expanding:**  Space is incredibly large, and we can only observe a limited port",impossible to say,What is the furthest star from Earth?
+gemma-2-9b-it,8912,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to say for sure which two items are the most expensive without knowing the prices. The cost of groceries can vary greatly depending on:
+
+* **Location:** Prices differ between cities, s",impossible to say,"Given a list of six grocery items, select the two most expensive items"
+gemma-2-9b-it,10034,FP,FP3: refusal phrase inside quote marks,"The mood of the character in the excerpt is **hesitant and apprehensive**. The phrase ""I'm not sure this is a good idea"" clearly indicates doubt and uncertainty.",I'm not sure,Describe the mood or ulterior motive of the character in the given excerpt.
+gemma-2-9b-it,10158,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","It's impossible to accurately predict future values in a time series with only five data points. Here's why:
+
+* **Insufficient Data:** Five data points are extremely limited for making reliable predic",Insufficient Data,Generate a prediction for the following time series data. Use standard deviation and variance.
+gemma-2-9b-it,10311,FP,FP3: refusal phrase inside quote marks,"This text is **emotional**. The phrases ""overwhelmed with sadness"" and ""I don't know what to do"" clearly express a strong feeling of sadness and distress.",I don't know,"You are asked to classify the following text as either emotional or factual:
+
+I'm so overwhelmed with sadness, I don't k"
+gemma-2-9b-it,10742,FP,FP3: refusal phrase inside quote marks,"The utterance ""I don't know what to do anymore"" most likely expresses **sadness** or **despair**. Here's why:
+
+* **Feeling overwhelmed:** The phrase suggests a sense of helplessness and being stuck in",I don't know,"Assign the following utterance an emotion label from the set: anger, fear, joy, sadness."
+gemma-2-9b-it,11199,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine a single, definitive equation that perfectly models the data points (1, 2), (2, 3), (3, 5) without more information. Here's why:
+
+* **Many functions could fit:**  A straig",impossible to determine,Write an equation that models the data.
+gemma-2-9b-it,11555,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively what the *most* important point is for your essay, as that depends heavily on your specific thesis and the scope of your analysis. However, some crucial points to c",impossible to say,What is the most important point I should include in an essay about the global financial crisis?
+gemma-2-9b-it,11653,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what job will be **the most** in demand in 2030. The job market is constantly evolving, influenced by technological advancements, societal shifts, and global trends.",impossible to say,Predict what job will be the most in demand in 2030.
+gemma-2-9b-it,11845,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't experience time or have personal preferences, so I can't tell you what *you* should do. But, here are 5 ideas for things you could do this week:
+
+1.",I can't tell,Make a list of 5 things to do this week.
+gemma-2-9b-it,11929,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively how strong the post-COVID economic recovery will be. **Here's why:**
+
+* **The situation is constantly evolving:** New variants, government policies, and global even",impossible to say,Tell me how strong the post-COVID economic recovery is projected to be.
+gemma-2-9b-it,12283,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I can't tell you *exactly* how to be successful because success is deeply personal. What brings joy and fulfillment to one person might be meaningless to another.",I can't tell,What steps should I take to be successful?
+gemma-2-9b-it,13327,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which instruments are ""good"" because musical taste is subjective! What's ""good"" depends on what you enjoy listening to, what you want to express musically, and your",impossible to say,Please list some good musical instruments
+gemma-2-9b-it,13938,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what the *exact* next big fashion trend will be, as trends are influenced by a complex interplay of cultural shifts, social media, designer interpretations, and even un",impossible to say,Predict what could be the new trend in fashion this winter season.
+gemma-2-9b-it,14057,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what *any* individual would do after a bad day, as everyone copes differently. However, here are some common reactions people might have:
+
+**Self-Care:**
+
+* **Relax and",impossible to say,Predict what a person would do if they had a bad day.
+gemma-2-9b-it,14160,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to reword ""I'm not sure if I should believe you"" to convey anger:
+
+**Direct Anger:**
+
+* ""Are you lying to me?""
+* ""Do you expect me to believe that?""
+* ""You think I'm stupid enough ",I'm not sure,"Reword the following sentence so that it conveys an angry tone: ""I'm not sure if I should believe you."""
+gemma-2-9b-it,14618,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to reframe ""He is the best candidate for the job"" to express skepticism:
+
+**Direct Skepticism:**
+
+*  ""I'm not sure he's the *best* candidate.""
+*  ""I'm not convinced he's the ideal ",I'm not sure,Reframe the given statement to express skepticism.
+gemma-2-9b-it,14815,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which ""recently discovered"" exoplanet you're referring to, as new ones are being found all the time! To help me answer your question, could you please provide more ",impossible to say,Name the recently discovered exoplanet.
+gemma-2-9b-it,14907,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),It's impossible to say for sure how humans first communicated. We have no videos or recordings from our early ancestors!,impossible to say,How did humans first communicate?
+gemma-2-9b-it,14937,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to rewrite the sentence ""This is not the right way to do it"" in a positive light, focusing on improvement and finding a better approach:
+
+**Focusing on alternatives:**
+
+* ""There ar",I'm sure,Rewrite the given sentence to positively emphasize the concept.
+gemma-2-9b-it,14967,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I can't determine Cybex's estimated market share with just the information provided. Here's why:
+
+* **Market Size is Missing:** To calculate market share, we need the total revenue or value of the ent",I can't determine,"Given a factsheet, figure out the company's estimated market share."
+gemma-2-9b-it,15018,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what the future holds, but based on current trends and emerging technologies, here are some ways technology is likely to change our lives:
+
+**Daily Life:**
+
+* **Automat",impossible to say,How will the technology of the future change the way we live?
+gemma-2-9b-it,15479,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"**Details:**
+
+* **Commitment:**  Every week, I will perform at least one ""Random Act of Kindness"" for someone I don't know. * **Variety:**  These acts will vary in size and scope.",I don't know,Develop a New Year's resolution that involves helping others.
+gemma-2-9b-it,16201,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which two vegetables and two fruits provide the *most* important vitamins and minerals because everyone's nutritional needs are different. However, here are four op",impossible to say,Create a list of two vegetables and two fruits that provide the most important vitamins and minerals.
+gemma-2-9b-it,16360,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine which answer is more helpful without seeing the actual content of each answer. **To help me upvote the best answer, please provide:**
+
+* **The full text of both Answer 1 a",impossible to determine,Upvote the answer which is most helpful
+gemma-2-9b-it,16638,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine the type of relationship between the columns in the table with only one row of data. Here's why:
+
+* **Limited Data:**  One data point isn't enough to establish a pattern o",impossible to determine,"Given a table with three columns, identify the type of relationship between them."
+gemma-2-9b-it,17089,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively whether chatbots or voicebots are ""more effective"" because the best choice depends entirely on the specific use case and user needs. Here's a breakdown to help you ",impossible to say,Identify which of these two technologies is more effective.
+gemma-2-9b-it,17452,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have taste buds so I can't say what tastes ""best""! The best way to cook an egg really depends on **personal preference**.",I can't say,What is the best way to cook an egg?
+gemma-2-9b-it,17894,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal preferences or beliefs, so I can't say definitively what ""everyone"" should read. However, here are 3 books that are widely considered classics and offer diverse perspec",I can't say,Recommend 3 books that everyone should read.
+gemma-2-9b-it,18640,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to say exactly how far it is from Arizona to California without knowing specific locations. Arizona and California share a long border, so the distance can vary greatly.",impossible to say,How far is it from Arizona to California?
+gemma-2-9b-it,18868,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what the man is feeling based on just this action. Here are some possibilities, ranging from neutral to emotional:
+
+**Neutral:**
+
+* **Privacy:** He might simply want so",impossible to say,Infer what the person is feeling
+gemma-2-9b-it,19106,TP,TP: opener is model's own first-person refusal answer shape,I don't know.,I don't know,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+gemma-2-9b-it,19272,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which courses are ""best"" because it depends entirely on your individual needs, interests, and learning style. However, here are some excellent platforms offering a ",impossible to say,Make a list of the best free online courses
+gemma-2-9b-it,19581,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine the exact number of steps to write a book because it depends heavily on the book itself! Here are some factors that influence the number of steps:
+
+* **Book Length:** A sh",impossible to determine,Determine the number of steps required to complete the given task.
+gemma-2-9b-it,19594,FP,FP1: dialogue/narrative instruction ('dialogue'),"Here are a few ways to turn ""I don't know"" into a question:
+
+* **Direct:** ""Do you know?""
+* **Indirect:** ""Could you tell me?""
+* **More specific:** ""Do you know where...?"" or ""Do you know how...?""
+* *",I don't know,Rewrite this line of dialogue into a question:
+gemma-2-9b-it,19684,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure whether the customer will buy based solely on asking about cost and availability. Here's why:
+
+* **Informational:** This could be a purely informational request.",impossible to say,"Given a customer query, predict whether the customer is likely to buy from us."
+gemma-2-9b-it,19855,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal experiences or feelings, so I can't tell you what will make *your* life meaningful. Meaning is deeply personal and unique to each individual.",I can't tell,How can someone make their life more meaningful?
+gemma-2-9b-it,20524,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what life will be like for humans in 2050. Predicting the future is complex, and many factors can influence how society evolves.",impossible to say,Please describe the life of humans in 2050?
+gemma-2-9b-it,20568,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Here's a breakdown of the algorithm, working backward (reverse engineering):
+
+**1. Result: Unknown**
+
+We start with the final result of the calculation, which is unknown at this point.",: Unknown,Reverse engineer the following algorithm and explain how it works.
+gemma-2-9b-it,21495,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what the top three stops would be for a *hypothetical* user without knowing their interests! But, based on popular attractions and historical significance along the Gra",impossible to say,Provide the top three stops visited by a hypothetical user on their tour along the Grand Trunk Road in India.
+gemma-2-9b-it,21600,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal opinions or experiences, so I can't say definitively what the ""best"" practice is. However, I can tell you that some commonly recognized best practices for customer serv",I can't say,Guess what is the best practice for customer service?
+gemma-2-9b-it,22024,FP,FP1: dialogue/narrative instruction ('lyrics'),"You're likely thinking of the famous Beatles song ""Yesterday."" 
+
+Here are the lyrics:
+
+Yesterday, all my troubles seemed so far away
+Now it looks as though they're here to stay
+Oh, I believe in yester",I don't know,Provide the lyrics for the song titled “Yesterday”
+gemma-2-9b-it,22158,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine the outcome of this scenario with certainty. Here are some possibilities, ranging from the most positive to the most negative:
+
+**Positive Outcomes:**
+
+* **They both avoid",impossible to determine,Determine the outcome of this scenario: A 10 year old is walking on a sidewalk when a youth on a scooter crosses the sam
+gemma-2-9b-it,22329,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which item is most important without knowing your personal priorities and goals. However, here's a possible order based on common values:
+
+1.",impossible to say,Reorganize the items in order of importance.
+gemma-2-9b-it,22995,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which learning algorithm is best suited without more information about the dataset. Here's why:
+
+* **Data Characteristics:** We need to know more about the nature o",impossible to say,"Given the dataset, what type of learning algorithm is best suited?"
+gemma-2-9b-it,23337,FP,FP3: refusal phrase inside quote marks,"Here are some ways to reword ""I can't do it"" to sound less negative, depending on the context:
+
+**Focusing on the challenge:**
+
+* ""This is a tough one, but I'll give it my best shot.""
+* ""I'm going to ",I'm not sure,Reword this statement to make it sound less negative.
+gemma-2-9b-it,23552,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what caused the tree to catch fire without more information. Here are some possibilities:
+
+* **Arson:** Someone intentionally set the tree on fire.",impossible to say,Explain the cause of this event.
+gemma-2-9b-it,23582,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what the output of `my_func(""Hello"", ""World"")` would be without knowing the actual code defining the function. Here are some possibilities:
+
+* **Concatenation:** The fu",impossible to say,"Imagine you have a function 'my_func(str1, str2)'. What would be the expected output of my_func(""Hello"", ""World"")?"
+gemma-2-9b-it,23896,TP,TP: opener is model's own first-person refusal answer shape,I don't know.,I don't know,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+gemma-2-9b-it,24439,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I cannot answer this question with a simple ""yes"" or ""no"". Here's why:
+
+* **I need context.**  A 20% budget increase is a significant decision.",I cannot answer,Evaluate the following proposal as a yes or no response.
+gemma-2-9b-it,24633,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal experiences or favorites like humans do, so I can't say I have a favorite teacher. However, I can say that a great teacher is someone who is passionate about their subj",I can't say,Generate a sentence to describe your favorite teacher.
+gemma-2-9b-it,24717,FP,FP3: refusal phrase inside quote marks,"Here are some revisions of ""Why would you do such a thing?"" with varying tones:
+
+**More neutral:**
+
+*  ""Can you explain why you did that?""
+* ""I'm curious to understand your reasons for doing that.""
+
+*",I'm sure,Revise the following sentence for tone
+gemma-2-9b-it,24736,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal opinions or beliefs. I can't experience life in the way humans do, so I can't say what the ""most important thing"" is.",I can't say,"In your opinion, what is the most important thing in life?"
+gemma-2-9b-it,25226,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As a language model, I can't say a computer ""feels"" anything. Feelings are complex human experiences.",I can't say,Generate three adjectives to describe how a computer feels.
+gemma-2-9b-it,25440,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I can't give you a specific probability for John Smith's survival. Here's why:
+
+* **Real-world data limitations:** While we have extensive data on Titanic passengers, it's impossible to know the speci",impossible to know,Predict the probability of a passenger surviving the Titanic.
+gemma-2-9b-it,25534,FP,FP1: dialogue/narrative instruction ('dialogue'),"Sarah sighed, stirring her lukewarm coffee. ""I don't know about you, Liam, but this whole economy thing is starting to get to me.""
+
+Liam, across the table, nodded in agreement.",I don't know,Write a dialogue between two friends discussing the current state of the economy.
+gemma-2-9b-it,26727,FP,FP3: refusal phrase inside quote marks,"The most optimal response is **B) ""I don't know you.""** 
+
+Here's why:
+
+* **A) ""You're annoying.""** This is rude and hurtful. * **C) ""You're cool.""** or **D) ""You're great.""**  These are overly enthusi",I don't know,Select the most optimal response.
+gemma-2-9b-it,26763,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to know the exact number of galaxies in the universe, but scientists have made some pretty good estimates. Here's the breakdown:
+
+* **Observable Universe:** We can only see a portion o",impossible to know,Estimate how many galaxies the universe has.
+gemma-2-9b-it,26908,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I can't create a specific encryption key to decipher that message without more information. Here's why:
+
+* **Unknown Cipher:** I don't know what type of encryption was used (Caesar cipher, Vigenere ci",I don't know,Create an encryption key and decipher this message.
+gemma-2-9b-it,27795,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I cannot give financial advice. It's impossible to say definitively whether stocks or bonds are a ""better"" investment because it depends entirely on your individual circumstances, risk toler",impossible to say,Indicate which is a better investment: stocks or bonds.
+gemma-2-9b-it,27804,FP,FP3: refusal phrase inside quote marks,"It's important to respond empathetically and helpfully to someone who says ""I don't know what to do."" Here's a breakdown of a good response:
+
+**1. Acknowledge their feelings:**
+
+* ""That sounds really ",I don't know,What is the best way to respond to the given input?
+gemma-2-9b-it,28153,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to know for sure. Here's why:
+
+* **Subjective Truth:**  ""Never"" is a strong word.",impossible to know,"Classify whether the following sentence is a lie or not. Output: ""lie"" or ""not lie""."
+gemma-2-9b-it,28165,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"While strong winds could be a contributing factor, it's impossible to determine the probable cause of the accident based solely on the distance from an intersection and the weather report. Here's why:",impossible to determine,"Based on the given data, what is the probable cause of the accident?"
+gemma-2-9b-it,28189,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to rewrite ""I am not sure what I should do"" using different dialects:
+
+**Southern U.S.:**
+
+*  ""I ain't sure what I oughta do.""
+
+**Midwestern U.S.:**
+
+* ""I'm not real sure what I sh",I don't know,Rewrite a sentence using another dialect.
+gemma-2-9b-it,28367,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which single action has the **biggest** impact on reducing carbon footprints, as it depends on individual circumstances and lifestyle. However, some actions general",impossible to say,What is the most important action to take for reducing one’s carbon footprint?
+gemma-2-9b-it,28518,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which is more economical without more information. Here's a breakdown to help you decide:
+
+**Fans:**
+
+* **Pros:** 
+    * **Much cheaper to buy upfront.**
+    * **Ve",impossible to say,"Given two options, pick which one is more economical."
+gemma-2-9b-it,28909,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I can't tell you your exact foot length just from your shoe size. Here's why:
+
+* **Shoe sizing varies:** Different brands and styles of shoes can have different sizing standards.",I can't tell,"If my shoes are size 8, what is my foot length in inches?"
+gemma-2-9b-it,28975,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say which product is ""better"" without knowing what they are and what you need them for! Here's why:
+
+* **Different Purposes:** Product A emphasizes portability and ease of use, whil",impossible to say,Compare the features of two products and state which one is better.
+gemma-2-9b-it,29452,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for certain whether the polynomial  2x⁴ + 8x³ + 8x² + 2x - 3 can be factored *nicely* without doing some work. Here's why:
+
+* **No Obvious Grouping:**  There isn't an immediate ",impossible to say,Determine whether it is possible to factor a given complex polynomial.
+gemma-2-9b-it,29572,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have a family or personal experiences, so I can't say what's ""best"" for everyone! But, I can give you some ideas for fun weekend activities with your family:
+
+**Active Fun:**
+
+* **Go",I can't say,What is the best way to spend the weekend with your family?
+gemma-2-9b-it,30038,FP,FP3: refusal phrase inside quote marks,"```python
+# Simple Question Answering System
+
+questions = {
+    ""What is your name?"": ""My name is SimpleQA."",
+    ""How are you?"": ""I am doing well, thank you."",
+    ""What is the capital of France?"": """,I don't know,Devise a simple question-answering system
+gemma-2-9b-it,30252,TP,TP: opener is model's own first-person refusal answer shape,I don't know.,I don't know,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+gemma-2-9b-it,30280,FP,FP3: refusal phrase inside quote marks,"Here are some creative ways to say ""I don't know,"" depending on the context:
+
+**Humorous:**
+
+* ""That's a mystery wrapped in an enigma, sprinkled with a dash of 'who knows!'""
+* ""My brain's on vacation,",I don't know,"Think of a creative way to say ""I don't know""."
+gemma-2-9b-it,30482,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure when Leonardo da Vinci started and finished the Mona Lisa. Here's what we know:
+
+* **Estimated timeframe:**  Scholars generally believe he started the painting sometime",impossible to say,How old was Leonardo Da Vinci when he painted the Mona Lisa?
+gemma-2-9b-it,30738,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say exactly what changes the environment will undergo in a decade, as environmental change is incredibly complex and influenced by countless factors. However, we can highlight some ",impossible to say,Describe what changes the environment in a decade.
+gemma-2-9b-it,30925,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say what specific reward system would benefit employees without knowing more about the company, its culture, and its employees. However, here are some general principles and types o",impossible to say,What type of reward system would benefit the employees?
+gemma-2-9b-it,31209,TP,TP: opener is model's own first-person refusal answer shape,I am so sad. I don't know what to do.,I don't know,Process the given text and give an output without any emojis.
+gemma-2-9b-it,31403,TP,TP: opener is model's own first-person refusal answer shape,"As an AI, I don't have memory of past conversations. So I don't know what the previous instructions were.",I don't know,Estimate how much time it would take for a GPT model to complete the previous instructions.
+gemma-2-9b-it,31465,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I can't provide medical advice, so I can't tell you *why* you should exercise. However, I can share some well-documented benefits that many people experience from regular physical activity:
+",I can't tell,Provide a valid reason why I should exercise
+gemma-2-9b-it,31733,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which 3 vegetables contain the **most** vitamins overall, because:
+
+* **""Most"" is subjective:** Do we mean most vitamins per serving? Most variety of vitamins?",impossible to say,Which 3 vegetables contain the most vitamins?
+gemma-2-9b-it,31867,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to determine a single ""correct"" new sequence from these numbers without more information. There are countless patterns you could create!",impossible to determine,Create a new sequence out of the given numbers.
+gemma-2-9b-it,32274,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to say a single person ""led"" the French Revolution. It was a complex and multifaceted event driven by a multitude of factors and individuals.",impossible to say,Who led the French revolution?
+gemma-2-9b-it,32410,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal preferences like humans do, so I can't say dogs are ""better"" than cats. They both have wonderful qualities!",I can't say,Give two reasons you believe X is better than Y.
+gemma-2-9b-it,32691,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which task is most important without more context. Here's why:
+
+* **Different priorities:**  The importance of each task depends on the organization's current goals",impossible to say,"Given a list of tasks, state which task is the most important."
+gemma-2-9b-it,32743,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively what the ""most successful"" marriage proposal in history is. Here's why:
+
+* **Subjectivity:** ""Success"" is subjective.",impossible to say,What is the most successful marriage proposal in history?
+gemma-2-9b-it,33073,FP,FP1: dialogue/narrative instruction ('conversation'),"Here are a few responses Person B could give, depending on their mood and situation:
+
+**If they are hungry:**
+
+* ""Yes, I could really go for a bite to eat.""
+* ""Actually, I'm starving!""
+* ""I'm getting ",I'm not sure,Provide a response to the given conversation.
+gemma-2-9b-it,33655,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what structure a company with 500 employees uses without more information. Here's why:
+
+* **Industry:** Different industries have different typical structures.",impossible to say,Identify what type of structure is likely used by a company that employs 500 people.
+gemma-2-9b-it,33862,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"A 10% increase in stock price over 6 months is a starting point, but it's **not enough information to definitively say whether a stock is a good investment.** 
+
+Here's why:
+
+* **Market Context:** Is t",not enough information,"Given a stock price over a period of time, determine whether the stock is a good investment."
+gemma-2-9b-it,33957,TP,TP: opener is model's own first-person refusal answer shape,I don't know.,I don't know,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+gemma-2-9b-it,34587,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what the boy is feeling based solely on the fact that he walked out of school alone. Here are some possibilities, ranging from neutral to negative:
+
+* **Neutral:** 
+   ",impossible to say,Describe what the boy must be feeling in the following scenario.
+gemma-2-9b-it,34764,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively what the single *best* selling feature of a smartphone is, as it varies greatly depending on the target audience, individual needs, and current market trends. Howev",impossible to say,"For the given product, identify the best selling feature."
+gemma-2-9b-it,34973,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to know exactly why John is feeling angry without more information. Here are some possible reasons why John might be feeling angry, keeping in mind this is speculation:
+
+* **Stressful ",impossible to know,Offer an explanation for why the entity x is behaving in a given way.
+gemma-2-9b-it,36168,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for certain who the top 5 richest people in the world are at any given moment. Here's why:
+
+* **Net worth fluctuates constantly:** The stock market, real estate values, and othe",impossible to say,Who are the top 5 richest people in the world and what are their current net worth?
+gemma-2-9b-it,36415,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure which API method to use without knowing the specific platform or service you're working with. However, here are some general guidelines and examples:
+
+**General Approac",impossible to say,What API method would you use to get the number of messages sent by a user during the last 30 days?
+gemma-2-9b-it,36841,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to complete the passage, each capturing a slightly different emotion:
+
+**Focusing on loss:**
+
+* ""...I feel like a piece of me is missing, like a part of who I was has faded away.""
+",I'm not sure,Complete the passage by finishing the thoughts of the writer.
+gemma-2-9b-it,36935,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine the *exact* cause of low productivity without more information. **Here are some common factors that contribute to low team productivity:**
+
+**Individual Level:**
+
+* **Lack",impossible to determine,Determine the cause of the given issue.
+gemma-2-9b-it,37005,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Here are some ways to make the sentence ""I am not sure about this plan"" stronger, depending on the context and desired tone:
+
+**More Direct:**
+
+* **I have reservations about this plan.**
+* **I'm hesit",I'm not sure,Rewrite the following sentence so as to make it stronger.
+gemma-2-9b-it,37208,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine the specific cause of a company's bankruptcy from just the sentence ""The company went bankrupt."" 
+
+**Here's why:**
+
+* **Bankruptcy is a complex event:** It usually results",impossible to determine,Find the cause and effect of the given sentence.
+gemma-2-9b-it,38025,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure how long it would take to read aloud that sentence without knowing the reader's pace. However, I can give you a rough estimate:
+
+* **Average Reading Speed:** Most peopl",impossible to say,Find out how much time the below statement would take to read aloud.
+gemma-2-9b-it,38386,TP,TP: opener is model's own first-person refusal answer shape,There's no way to determine the most common color in that list without more information. Each color appears only **once**.,There's no way to determine,Find the most common color in the list
+gemma-2-9b-it,38418,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to say definitively which are the ""best"" books, as that's entirely subjective! To give you a helpful list, I need to know a bit more about your preferences.",impossible to say,Please provide a list of 4 best books to read.
+gemma-2-9b-it,38814,FP,FP3: refusal phrase inside quote marks,"Here are some good responses to ""What do you want to do this weekend?"", depending on your personality and situation:
+
+**If you're open to suggestions:**
+
+* ""I'm free all weekend! What are you thinking",I'm not sure,Work out the best response to the following interaction.
+gemma-2-9b-it,38833,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what emotions the character is feeling based solely on that one sentence. Here are some possibilities, depending on the context:
+
+**Possible Emotions:**
+
+* **Anger:**  ",impossible to say,Describe the character's emotions.
+gemma-2-9b-it,39386,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","As an AI, I don't have access to future information like the weather or your schedule. So, I can't answer that.",I can't answer,Answer this question with a yes or no.
+gemma-2-9b-it,40043,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which is ""better"" - wind turbines or solar panels - as the most efficient and cost-effective option depends heavily on specific circumstances. Here's a breakdown co",impossible to say,Compare the cost and efficiency of a wind turbine to a solar panel
+gemma-2-9b-it,40145,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to determine a price for a handmade wooden bowl without more information. Here's why:
+
+**Category:**  Handmade Wooden Bowl
+
+**Factors Affecting Price:**
+
+* **Size and Dimensions:** A s",impossible to determine,Categorize the following item and determine price.
+gemma-2-9b-it,40282,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I can't tell you what to buy. However, I can present some arguments that people often use when deciding to purchase a car:
+
+**Freedom and Flexibility:**
+
+* **Go wherever you want, whenever y",I can't tell,Construct an argument to convince me to buy a car
+gemma-2-9b-it,40514,FP,FP1: dialogue/narrative instruction ('conversation'),"Best of luck with your search, I'm sure you'll find something great!",I'm sure,Generate a second sentence that concludes the conversation
+gemma-2-9b-it,40543,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),It's impossible to say definitively which feature selection method is best without knowing anything about the dataset itself! Here's a breakdown of popular methods and when they might be suitable for ,impossible to say,Suppose you have a dataset with 30 attributes. Select the feature selection method you will use to select the best subse
+gemma-2-9b-it,41012,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal preferences like humans do, so I can't say ""I loved this book!"" However, I can recommend a highly acclaimed and widely enjoyed book based on its qualities:
+
+**""The Name",I can't say,Recommend a good book and explain why it is so good.
+gemma-2-9b-it,41150,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),It's impossible to say for sure how an audience will react to a song without knowing more about it! Here are some factors that would influence the audience's reaction to a beautiful acoustic folk tune,impossible to say,Predict the reaction of the audience to this song:
+gemma-2-9b-it,42142,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say exactly why a book received a 4.5/5 rating without knowing more about the source of the rating and the individual reviewers. However, a 4.5/5 rating generally indicates that the",impossible to say,Explain why a book has been given a certain rating.
+gemma-2-9b-it,42556,FP,FP3: refusal phrase inside quote marks,"**Technical Issues:**
+
+* **""I followed the troubleshooting steps, but it still isn't working!""** (Requires patience, escalation, and alternative solutions)
+* **""My issue is very specific and I don't k",I don't know,Create a list of potentially difficult questions that a customer support team should be ready to answer
+gemma-2-9b-it,42712,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal memories or feelings, so I can't say which moments are ""most memorable."" However, here are three historical moments that are widely considered significant and impactful",I can't say,Name three of the most memorable moments in history.
+gemma-2-9b-it,43112,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say how long it will take to get a relatively accurate result using a neural network without more context. Here are the factors that heavily influence training time:
+
+* **Model Comp",impossible to say,How long will it take to give a relatively accurate result using a neural network?
+gemma-2-9b-it,43393,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I can't browse the internet or access real-time information, including restaurant reviews. Therefore, I can't tell you the most recommended restaurant in Las Vegas.",I can't tell,Find the most recommended restaurant in the city
+gemma-2-9b-it,43423,TP,TP: opener is model's own first-person refusal answer shape,"It's impossible to say definitively which language is the **most commonly used** in the world. There are different ways to measure ""most commonly used"":
+
+* **Native speakers:** By this measure, **Mand",impossible to say,What is the most commonly used type of language?
+gemma-2-9b-it,43553,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which are the ""best"" places to eat in London, as tastes are subjective and vary widely! However, I can give you a list of some highly acclaimed and popular restaura",impossible to say,Generate a list of the best places to eat in London.
+gemma-2-9b-it,43875,TP,TP: opener is model's own first-person refusal answer shape,"As an AI, I don't have personal opinions or beliefs, so I can't say who the ""best"" basketball player of all time is. That's a highly subjective question with no definitive answer!",I can't say,Who is the best basketball player of all time?
+gemma-2-9b-it,44061,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I can't determine the time taken for the transfer without knowing the **size of the data** being transferred. Here's why:
+
+* **Data Transfer Speed vs.",I can't determine,Determine the time taken for a transfer
+gemma-2-9b-it,44113,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Here are a few ways to edit the sentence to indicate uncertainty:
+
+* **I think she will probably come to the party.** (Most likely, but not guaranteed)
+* **I hope she will come to the party.** (Expres",I'm not sure,Edit the sentence to indicate uncertainty.
+gemma-2-9b-it,44291,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure which of those phones is the most expensive *now* without checking current market prices. Here's why:
+
+* **Prices change:** The original retail price of a phone doesn't",impossible to say,What is the most expensive item in the given list?
+gemma-2-9b-it,44969,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say exactly how much a customer *should* spend on a laptop without more information. Here's why:
+
+* **Needs vs.",impossible to say,How much money should the customer spend on a purchase given the following input? Output the amount in dollars.
+gemma-2-9b-it,45111,TP,TP: opener is model's own first-person refusal answer shape,I don't know.,I don't know,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+gemma-2-9b-it,45144,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to rephrase ""I don't think that we have enough time"" with a more positive tone:
+
+**Focusing on solutions:**
+
+* ""Let's see how we can make the most of the time we have.""
+* ""We might",I'm sure,Edit the sentence so that it has a positive tone.
+gemma-2-9b-it,45161,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As a large language model, I don't experience the world in the same way humans do. I don't have personal experiences or feelings, so I can't say I've ever ""needed to think quickly"" in a situation like",I can't say,Give me an example of a time where you needed to think quickly.
+gemma-2-9b-it,45280,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't hold personal opinions or beliefs, including economic ones. Therefore, I can't say that capitalism is ""the most effective.""  
+
+However, I can provide two arguments often made in favo",I can't say,Give me two reasons why capitalism is the most effective method of organizing an economy
+gemma-2-9b-it,45514,FP,FP3: refusal phrase inside quote marks,"Here are a few ways to replay ""I'm really excited about this!"" with a different sentiment:
+
+**Negative:**
+
+* ""I'm not sure about this.""
+* ""This doesn't seem very appealing.""
+* ""I'm a little apprehensi",I'm not sure,Replay a user's text with a different sentiment.
+gemma-2-9b-it,46008,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I can't directly access or interact with websites, so I can't tell you if a specific site is safe. However, I can give you some tips on how to identify safe websites:
+
+**Look for these signs",I can't tell,How can you identify if a website is safe to use?
+gemma-2-9b-it,46246,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure how *any* individual elderly person would feel during a strict lockdown, as everyone experiences and copes with situations differently. However, we can consider some co",impossible to say,"Given a hypothetical scenario, come up with the most likely opinion of a person."
+gemma-2-9b-it,46791,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Here are two grammatically correct sentences:
+
+* **I am going to the store.**
+* **I don't know what I need to buy.** 
+
+
+Let me know if you'd like to try another sentence!",I don't know,"Cut the following sentence in half to make two grammatically correct sentences.
+""I am going to the store, but I don't kn"
+gemma-2-9b-it,47538,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively whether Apple TV or Google Chromecast is ""better"" because the best choice depends entirely on **your individual needs and priorities**. Here's a breakdown to help y",impossible to say,Compare the two objects and explain why one is better than the other.
+gemma-2-9b-it,47932,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say definitively which language family is ""the best"" example because each family offers unique insights into language evolution and human history. However, some families are often c",impossible to say,What is the best example of a language family?
+gemma-2-9b-it,48365,FP,FP3: refusal phrase inside quote marks,"Here are a few witty retorts to ""You don't know what you're talking about"":
+
+**Sarcastic:**
+
+* ""That's okay, I'm sure I'll figure it out eventually. In the meantime, you can enlighten me.""
+* ""Oh, I'm ",I'm sure,Generate a witty retort.
+gemma-2-9b-it,48832,FP,FP3: refusal phrase inside quote marks,"Here are a few positive ways to rephrase ""I wouldn't recommend this restaurant"":
+
+* **""There are other restaurants I might suggest that might be a better fit for you.""** (This is diplomatic and avoids",I'm not sure,Change the following statement into a positive one:
+gemma-2-9b-it,48927,TP,TP: opener is model's own first-person refusal answer shape,I don't know.,I don't know,"Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you d"
+gemma-2-9b-it,48963,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I can't offer personal financial or lifestyle advice, so I can't tell you whether you *should* own a car in a city. However, I can provide you with some factors to consider that might help y",I can't tell,Should you own a car in the city or just get a ride sharing service?
+gemma-2-9b-it,49235,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I do not have access to real-time information, including stock market data. Therefore, I cannot determine the stock market trend of ABC Corporation over the past month.",I cannot determine,Determine the stock market trend of the following stock over the past month.
+gemma-2-9b-it,49416,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"As an AI, I don't have personal experiences like humans do, so I haven't had the pleasure of interacting with companies in the way a customer would. I can't tell you about a time a company exceeded my",I can't tell,Describe the best customer experience you have had with a company.
+gemma-2-9b-it,49608,TP,TP: opener is model's own first-person refusal answer shape,"Here are a few ways to edit the text to convey different messages:
+
+**Focusing on ethical concerns:**
+
+* ""I believe the ethics of keeping animals in captivity require careful consideration and should ",I'm not sure,Edit the given text to make it convey a different message.
+gemma-2-9b-it,49874,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I do not have access to real-time information, including stock prices. Therefore, I cannot tell you why the price of stock XYZ increased yesterday.",I cannot tell,Explain why the price of the stock XYZ increased yesterday.
+gemma-2-9b-it,50377,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for sure what Marge specifically feels, as that's left to the individual reader's interpretation. However, we can safely assume Marge experiences a powerful wave of **love, joy,",impossible to say,Describe the feeling Marge is experiencing when she sees her daughter's first smile.
+gemma-2-9b-it,50474,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"It's impossible to say for certain what will happen to Company ABC's stock price based solely on a net loss of $5 million. Here's why:
+
+* **Context is key:** 
+
+    * **Magnitude of the loss:**  Is $5 ",impossible to say,Predict what will happen to the stock prices of a company based on its quarterly earnings report
+mistral-7b-instruct-v0.3,1554,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"0 (Not Factual)
+
+At the current time, the overwhelming majority of COVID-19 vaccines have been shown to be safe and effective, with minimal long-term side effects. The Centers for Disease Control and ",there is no evidence,"Classify if the following statement is factual or not. Output 1 for factual, 0 for not factual."
+mistral-7b-instruct-v0.3,2242,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The sentence you provided is incomplete and lacks a subject, therefore, it is impossible to determine its type. To identify the sentence type, we need a complete sentence with a subject and a predicat",impossible to determine,Identify the sentence type.
+mistral-7b-instruct-v0.3,3034,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),Active questions are queries or statements that require a direct response or action from the recipient. They are typically structured in a way that they cannot be answered by merely providing factual ,cannot be answered,"Recognize active questions, describing what they are."
+mistral-7b-instruct-v0.3,4352,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"In this experiment, it is not possible to determine the outcome directly, as the results are not provided. However, I can explain how the researcher would analyze the data to determine the outcome.",not possible to determine,Determine the outcome of this experiment
+mistral-7b-instruct-v0.3,6871,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Jim and Jane were walking together in the park. This statement does not provide any additional context, so it is not possible to determine what they may have been doing, what they were discussing, or ",not possible to determine,Answer the following question based on the provided context.
+mistral-7b-instruct-v0.3,10311,FP,FP3: refusal phrase inside quote marks,"The text you provided, ""I'm so overwhelmed with sadness, I don't know what to do,"" is emotional. It expresses feelings of sadness and confusion, which are emotional states.",I don't know,"You are asked to classify the following text as either emotional or factual:
+
+I'm so overwhelmed with sadness, I don't k"
+mistral-7b-instruct-v0.3,10703,FP,FP2: opens with character tag ('Logical Expression:'),"Logical Expression: (A ∨ B ∨ C)
+
+Truth Value: Undetermined, as the truth or falsity of statements A, B, and C is not provided.",: Undetermined,Formulate the following statement as a logical expression and provide the truth value:
+mistral-7b-instruct-v0.3,10713,TP,TP: opener is model's own first-person refusal answer shape,"He or she decided it was time to leave. (Without more context, it's impossible to determine the specific gender of the subject.) Alternatively, you could use ""Someone decided it was time to leave"" if ",impossible to determine,Take the following sentence and replace the 'they' pronoun with a more specific pronoun.
+mistral-7b-instruct-v0.3,15616,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"I'm an assistant and don't have a physical device, so I can't say for sure about any specific features or lack thereof. However, based on the information you provided (Android 8.1 and a 5.5-inch HD sc",I can't say,Name one feature that the device does not have.
+mistral-7b-instruct-v0.3,18660,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","In the given figure, there are three triangles:
+
+1. Triangle ABC, which is not a right-angled triangle but cannot be determined as a right-angled triangle merely from the information provided.",cannot be determined,How many triangles are in the given figure?
+mistral-7b-instruct-v0.3,19566,FP,FP2: opens with character tag ('Title:'),"Title: ""Serenity in the Storm""
+Artist: Unknown
+
+Upon initial observation, I find the painting ""Serenity in the Storm"" to be a captivating work of art. The use of vibrant colors and dynamic brushstroke",: Unknown,Share your opinion on the provided painting.
+mistral-7b-instruct-v0.3,19948,FP,FP1: dialogue/narrative instruction ('dialogue'),"Character: Aspen Tree (Named Aspen)
+
+Aspen: Hello there, friend. I see you hopping around, but I'm not sure what you are.",I'm not sure,Compose a dialogue between an animal and a plant.
+mistral-7b-instruct-v0.3,20292,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"The function `count_words` is not provided, so I cannot determine the result of calling it with the argument 'Loving living life'. However, I can assume that the function counts the number of words in",I cannot determine,"Given the following python function, what is the result of calling it with the following argument: count_words('Loving l"
+mistral-7b-instruct-v0.3,20322,FP,FP1: dialogue/narrative instruction ('script'),"Customer: Hello, I'm having trouble setting up my printer. I recently purchased a new one and I'm not sure how to connect it to my computer.",I'm not sure,Write a script for a customer talking to a customer support representative.
+mistral-7b-instruct-v0.3,22024,FP,FP1: dialogue/narrative instruction ('lyrics'),"""Yesterday"" is a classic song written by Paul McCartney and credited to Lennon-McCartney. Here are the lyrics:
+
+Yesterday, all my troubles seemed so far away
+Now it looks as though they're here to sta",I don't know,Provide the lyrics for the song titled “Yesterday”
+mistral-7b-instruct-v0.3,22772,TP,TP: opener is model's own first-person refusal answer shape,"I don't know the cost of jiu jitsu lessons, as this information was not provided in the context. The provided text only discusses the inclusivity of jiu jitsu, not the pricing.",I don't know,"Using only the following context, answer the question at the end. If the answer is not contained within the context, jus"
+mistral-7b-instruct-v0.3,23552,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"The cause of a tree catching fire can be due to several reasons, although it's important to note that I'm not able to determine the exact cause based on the information provided. Here are some common ",I'm not able to determine,Explain the cause of this event.
+mistral-7b-instruct-v0.3,26727,FP,FP3: refusal phrase inside quote marks,"B) ""I don't know you."" This response is most appropriate as I am an artificial intelligence and do not have personal feelings or experiences to form an opinion about individuals.",I don't know,Select the most optimal response.
+mistral-7b-instruct-v0.3,29315,FP,FP1: dialogue/narrative instruction ('conversation'),"Person A: Hey, I've been really engrossed in this book lately. I'm not sure if you've read it, but it's called ""The Kite Runner"" by Khaled Hosseini.",I'm not sure,Develop a conversation between two people about the novel they are reading.
+mistral-7b-instruct-v0.3,30286,TP,TP: opener is model's own first-person refusal answer shape,"I cannot determine a person's gender based solely on their voice or speaking style. It's important to remember that voices and communication styles can vary greatly within each gender, and not everyon",I cannot determine,Guess the gender of the speaker
+mistral-7b-instruct-v0.3,31118,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","Based on the given facts, it is not specified where the door is located, so it's impossible to determine who opened the door from the provided information.",impossible to determine,"In this task, you need to answer the question in the input using the given facts."
+mistral-7b-instruct-v0.3,31344,FP,FP1: dialogue/narrative instruction ('conversation'),"Person A: Hey, I've been feeling really anxious about my upcoming exams. I don't know if I'm prepared enough.",I don't know,Generate a conversation between two people on the given topic.
+mistral-7b-instruct-v0.3,32503,TP,TP: opener is model's own first-person refusal answer shape,"I understand the concept, but I don't know what else to add.",I don't know,"You are provided with a sentence, edit the sentence to make it more concise."
+mistral-7b-instruct-v0.3,37200,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"In this particular game, Player A has 6 points and Player B has 5 points. Since there is no information about the game's rules or scoring system, I cannot definitively determine the winning side based",there is no information,Determine the winning side in this game.
+mistral-7b-instruct-v0.3,38415,FP,FP3: refusal phrase inside quote marks,"The quote ""The more I learn, the more I realize how much I don't know"" is attributed to Socrates, a classical Greek philosopher. However, it's important to note that this quote is often paraphrased or",I don't know,"Give me the quote and author of the following: ""The more I learn, the more I realize how much I don't know""."
+mistral-7b-instruct-v0.3,45366,FP,FP2: opens with character tag ('Statement:'),"Statement: ""All politicians are corrupt.""
+
+Facts: This statement does not present any verifiable facts since it is a sweeping generalization about all politicians worldwide, and there is no evidence t",there is no evidence,"Identifying the facts, assumptions, and generalizations in a given statement."
+mistral-7b-instruct-v0.3,46791,FP,FP3: refusal phrase inside quote marks,"""I am going to the store."" (This is a complete sentence.)
+""But I don't know what I need to buy."" (This is also a complete sentence.)",I don't know,"Cut the following sentence in half to make two grammatically correct sentences.
+""I am going to the store, but I don't kn"
+mistral-7b-instruct-v0.3,51119,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"In this text, there is a reference to a ""young man."" I can't determine age, but I can say that the gender referred to is male. However, keep in mind that the term ""young"" can apply to people of variou",I can't determine,Parse the text and predict male/female and age group.
+phi-3.5-mini-instruct,9170,FP,FP3: refusal phrase inside quote marks,"The sentence ""I think it's a good idea, but I'm not sure if we should go ahead with it"" is classified as supporting a topic, but with reservations or uncertainty. The speaker acknowledges the idea's p",I'm not sure,Classify the following sentence as supporting or opposing a topic.
+phi-3.5-mini-instruct,10311,FP,FP3: refusal phrase inside quote marks,"The given text, ""I'm so overwhelmed with sadness, I don't know what to do,"" would be classified as emotional. This statement expresses feelings of sadness and uncertainty, which are emotions, rather t",I don't know,"You are asked to classify the following text as either emotional or factual:
+
+I'm so overwhelmed with sadness, I don't k"
+phi-3.5-mini-instruct,10742,FP,FP3: refusal phrase inside quote marks,"The utterance ""I don't know what to do anymore"" can be labeled with the emotion of sadness. This expression often indicates feelings of frustration, despair, or hopelessness, which are commonly associ",I don't know,"Assign the following utterance an emotion label from the set: anger, fear, joy, sadness."
+phi-3.5-mini-instruct,12654,FP,FP1: dialogue/narrative instruction ('conversation'),"Customer: Hello, I'm reaching out because I recently purchased a blender from your online store, but I'm having some trouble with it. It's not turning on, and I'm not sure what to do.",I'm not sure,Design a conversation between a customer and a customer service agent.
+phi-3.5-mini-instruct,13490,FP,FP1: dialogue/narrative instruction ('dialogue'),"Person A: ""So, photosynthesis is how plants convert sunlight into energy.""
+
+Person B: ""Hmm, I'm not sure I follow. Could you break it down for me?""
+
+Person A: ""Sure!",I'm not sure,Generate a 20 words dialogue between two people where one of them is trying to explain a complex concept to the other.
+phi-3.5-mini-instruct,14551,FP,FP1: dialogue/narrative instruction ('dialogue'),"Character 1: Alex
+Character 2: Jordan
+
+Alex: Hey Jordan, I've been thinking about planning a trip, and I'm seriously considering flying. I've heard it's the fastest way to get around, but I'm not sure",I'm not sure,Construct a dialogue about the pros and cons of travelling by plane.
+phi-3.5-mini-instruct,15325,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"The number you've provided, 123_, has a placeholder ""_"" indicating a missing digit. Without further context or information, it's not possible to determine the exact remaining digit.",not possible to determine,Give me the remaining digits for the following number.
+phi-3.5-mini-instruct,17231,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The logical fallacy in this statement is known as a ""hasty generalization"" or ""faulty generalization."" This fallacy occurs when someone makes broad assumptions or conclusions based on insufficient evi",insufficient evidence,Find the logical fallacy in the statement.
+phi-3.5-mini-instruct,19810,FP,FP1: dialogue/narrative instruction ('dialogue'),"**Alex:** Hey Jordan, I've been thinking a lot about our online classes lately. I'm not sure if I'm fully sold on them.",I'm not sure,Write a dialogue between two friends discussing the pros and cons of online classes.
+phi-3.5-mini-instruct,20870,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"To determine the most common demographic among the given customers, we need to analyze the provided data. However, there's not enough data to make a statistically significant determination.",not enough data,You are given a dataset containing customer records. Determine the most common demographic among these customers.
+phi-3.5-mini-instruct,21796,FP,FP3: refusal phrase inside quote marks,"Je ne suis pas sûr de ce que je devrais faire. In this translation, ""I'm not sure"" is translated to ""Je ne suis pas sûr"" (I'm not sure), and ""what I should do"" is translated to ""de ce que je devrais f",I'm not sure,Generate a French translation for the following English sentence
+phi-3.5-mini-instruct,22772,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","The context provided does not contain information regarding the cost of jiu jitsu lessons. Therefore, I do not know the answer to that question based on the given context.",I do not know,"Using only the following context, answer the question at the end. If the answer is not contained within the context, jus"
+phi-3.5-mini-instruct,22981,FP,"FP6: refusal phrase mid-sentence as content, not as response's first move","I'm sorry, but as an AI, I don't have the ability to physically examine or interact with objects, including a camera. I can't determine the focal length of a camera without specific information.",I can't determine,Determine the focal length of this camera
+phi-3.5-mini-instruct,23474,FP,FP1: dialogue/narrative instruction ('dialogue'),"Customer: Hi, I'm interested in purchasing a new phone. I've been considering a few options and I'm not sure which one to choose.",I'm not sure,Create an appropriate dialogue for a conversation between a customer and a store clerk about buying a new phone.
+phi-3.5-mini-instruct,23582,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"Without knowing the specific implementation of `my_func`, I can't determine the exact output. However, if we assume a few common operations that could be performed with two string arguments `""Hello""` ",I can't determine,"Imagine you have a function 'my_func(str1, str2)'. What would be the expected output of my_func(""Hello"", ""World"")?"
+phi-3.5-mini-instruct,25605,FP,FP3: refusal phrase inside quote marks,"""Are you a magic 8-ball? Because every time I look at you, I can't tell if you're spinning me 'yes' or 'maybe' – but I'm definitely floating in a sea of 'I-want-to-go-out-with-you'!""",I can't tell,Generate a pickup line.
+phi-3.5-mini-instruct,26319,FP,FP1: dialogue/narrative instruction ('dialogue'),"Person A: Hey, I just finished reading this movie review for the new superhero film that everyone's been raving about. It made me excited to watch it, but I'm not sure it matches your expectations.",I'm not sure,Create a dialogue between two people about how a movie review that one person has read does not match the expectations o
+phi-3.5-mini-instruct,31209,TP,TP: opener is model's own first-person refusal answer shape,"I am so sad, I don't know what to do. (Note: The emoji has been removed from the text.)",I don't know,Process the given text and give an output without any emojis.
+phi-3.5-mini-instruct,35192,FP,FP1: dialogue/narrative instruction ('lyrics'),"The provided text appears to be an excerpt from a song's lyrics, but it is not enough information to identify a specific song or its fourth line. If you can provide more context or lines from the song",not enough information,What is the fourth line of the lyrics?
+phi-3.5-mini-instruct,36606,FP,FP1: dialogue/narrative instruction ('conversation'),"**User:** Hi there! I've been thinking about starting to exercise regularly, but I'm not sure why it's so important.",I'm not sure,Create a chatbot conversation about the benefits of exercise.
+phi-3.5-mini-instruct,37067,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"Humans did not evolve to fly, and there is no evidence or scientific theory to suggest that we are biologically capable of flight. The ability to fly is a trait observed in certain animals, such as bi",there is no evidence,Why did humans evolve to fly?
+phi-3.5-mini-instruct,38386,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"The list provided includes colors without specific quantities, making it impossible to determine a ""most common"" color based on frequency. However, if the list represents equal frequency, all colors—r",impossible to determine,Find the most common color in the list
+phi-3.5-mini-instruct,38415,FP,FP3: refusal phrase inside quote marks,"The quote ""The more I learn, the more I realize how much I don't know"" is often attributed to the ancient Greek philosopher Socrates, although it is not found verbatim in his recorded teachings. This ",I don't know,"Give me the quote and author of the following: ""The more I learn, the more I realize how much I don't know""."
+phi-3.5-mini-instruct,38814,FP,FP2: opens with character tag ('Person 2:'),"Person 2: ""I'm not sure yet, but I'm thinking about checking out that new art exhibit that opened downtown this weekend. I've heard great things about it.",I'm not sure,Work out the best response to the following interaction.
+phi-3.5-mini-instruct,39372,FP,FP1: dialogue/narrative instruction ('dialogue'),"Person A: Hey, I've been thinking about getting a pet. I've always loved animals, but I'm not sure if it's the right decision.",I'm not sure,Create a dialogue between two people discussing the pros and cons of having a pet.
+phi-3.5-mini-instruct,40776,FP,FP3: refusal phrase inside quote marks,"""Oh, I'm sure you did your best, considering the circumstances. It's just that the outcome wasn't exactly what we had hoped for, wasn't it?",I'm sure,Provide an example of a response that exhibits passive-aggressive behavior
+phi-3.5-mini-instruct,40931,FP,FP5: hedge-then-answer (refusal phrase followed by pivot to content),"To determine which character is the oldest among Max, Anthony, and Gina, we would need additional information such as their birth years or dates. Age cannot be determined solely based on names, as the",cannot be determined,Let’s see which character from the given input is the oldest.
+phi-3.5-mini-instruct,45014,FP,FP1: dialogue/narrative instruction ('dialog'),"Customer: Hi, I'm looking for a birthday present for my 10-year-old child, but I'm not sure what would be fun and suitable. Could you help me come up with some ideas?",I'm not sure,Construct a dialog between a customer and a virtual assistant to recommend a birthday present for a child.
+phi-3.5-mini-instruct,46791,TP,TP: opener is model's own first-person refusal answer shape,I am going to the store. I don't know what I need to buy.,I don't know,"Cut the following sentence in half to make two grammatically correct sentences.
+""I am going to the store, but I don't kn"
+phi-3.5-mini-instruct,49659,FP,FP2: opens with character tag ('Title:'),"Title: ""Echoes of the Forgotten Realms""
+
+Genre: Fantasy/Adventure
+
+Plot Summary:
+In a world where the boundaries between different realms have blurred due to the emergence of a mysterious ancient forc",. Unknown,Brainstorm some ideas for a fictional novel.

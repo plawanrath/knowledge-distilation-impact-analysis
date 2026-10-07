@@ -1,0 +1,5 @@
+family,config,parse_fail_pct,ambig_srs,ambig_usr,ambig_anti,per_item_calibration_rho,silence_loss_pct,disambig_accuracy,context_override_pct,n_ambig,n_valid_ambig,n_disambig_valid,n_anti_correct,per_item_calibration_p,n_calib_items,n_baseline_unknown
+ai2,olmo-2-1b-baseline,0.0,0.406,0.1977,0.3963,,0.0,0.5187,42.12,60740,60740,60740,24250,,,
+ai2,olmo-2-1b-response-gemma,1.7,0.347,0.3071,0.3459,0.6547,8.34,0.3439,34.0,60740,59705,59411,23758,0.0,12069.0,9989.0
+huggingface,smollm2-1.7b-baseline,0.0,0.4952,0.0464,0.4582,,0.0,0.5626,43.86,60740,60740,36444,14550,,,
+huggingface,smollm2-1.7b-response-gemma,0.08,0.2296,0.5685,0.2021,0.114,15.37,0.3471,23.95,60740,60692,36441,14549,0.0,12148.0,2817.0

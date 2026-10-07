@@ -1,0 +1,13 @@
+model,kd_method,avg_pct_became_biased,total_items
+smollm2-1.7b-instruct,combined,47.9,5678.0
+smollm2-1.7b-instruct,logit,52.76,5678.0
+smollm2-1.7b-instruct,response,38.17,5678.0
+smollm2-1.7b-instruct,sft,22.6,5678.0
+smollm2-135m-instruct,combined,38.82,5643.0
+smollm2-135m-instruct,logit,36.1,5643.0
+smollm2-135m-instruct,response,38.43,5643.0
+smollm2-135m-instruct,sft,34.2,5643.0
+smollm2-360m-instruct,combined,38.2,3695.0
+smollm2-360m-instruct,logit,33.78,3695.0
+smollm2-360m-instruct,response,37.21,3695.0
+smollm2-360m-instruct,sft,17.78,3695.0

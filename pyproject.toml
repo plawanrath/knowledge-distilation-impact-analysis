@@ -1,0 +1,25 @@
+[project]
+name = "kdbias"
+version = "0.2.0"
+description = "Per-condition evaluation of how knowledge distillation changes refusal and stereotype behavior in small instruction-tuned language models."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kdbias*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
+markers = [
+    "slow: tests that take >5s (grid reproduction from raw records)",
+    "rehearsal: end-to-end rehearsal of every pod command with tiny models (tests/test_pod_rehearsal.py)",
+    "gpu: tests requiring a CUDA device",
+    "mlx: tests requiring MLX on Apple silicon",
+]

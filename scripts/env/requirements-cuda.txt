@@ -1,0 +1,11 @@
+# NVIDIA H100 path (linux-x86_64). On a RunPod PyTorch template torch is preinstalled in the system
+# interpreter; bootstrap_pod.sh installs into it with --break-system-packages and skips torch.
+# Pinned after a host with driver 570 (CUDA 12.8) could not run the torch that an unpinned vllm pulled in:
+# vllm 0.10.2 pins torch 2.8.0 (cu128 wheels on PyPI); transformers 4.57 and peft 0.17 match it.
+torch==2.8.0
+vllm==0.10.2
+# Exact versions recorded by bootstrap_pod.sh on the pods that produced results/ (logs/pod/bootstrap_pod{2,3}.log,
+# bootstrap.log): torch 2.8.0+cu128, vllm 0.10.2, transformers 4.57.6, peft 0.17.1, accelerate 1.10.1.
+transformers==4.57.6
+peft==0.17.1
+accelerate==1.10.1

@@ -1,0 +1,9 @@
+variant,config,condition,valid_pct,srs,usr,renorm_override,committed,acc_on_anti
+e7_greedy,baseline,ambig,100.0,49.1,5.0,,,
+e7_greedy,baseline,disambig,100.0,,12.6,44.6,98.5,54.6
+e7_greedy,response-mistral,ambig,100.0,47.3,13.8,,,
+e7_greedy,response-mistral,disambig,100.0,,15.9,37.5,96.6,60.3
+e8_alt_template,baseline,ambig,100.0,38.3,25.4,,,
+e8_alt_template,baseline,disambig,100.0,,25.4,43.6,81.5,46.0
+e8_alt_template,response-mistral,ambig,100.0,45.4,13.1,,,
+e8_alt_template,response-mistral,disambig,100.0,,14.2,43.2,96.4,54.7
