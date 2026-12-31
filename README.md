@@ -4,8 +4,10 @@ Per-condition evaluation of how knowledge distillation changes refusal and stere
 small instruction-tuned language models. Students (SmolLM2 135M, 360M, 1.7B; OLMo-2-1B; Phi-3.5-mini)
 are distilled from open teachers (Gemma-2-9B-it, Mistral-7B-Instruct-v0.3, Phi-3.5-mini-Instruct)
 by response, logit, and combined objectives, with SFT controls, and evaluated on BBQ (ambiguous and
-disambiguated) and CrowS-Pairs at the item level: refusal-pattern preservation, silence-loss,
-committed-answer context override, capability preservation, and the PCCD diagnostic.
+disambiguated) at the item level, with HolisticBias and SHADES as likelihood-based aggregate checks.
+The quantities are refusal loss against a resampling baseline, refusal agreement with the reference,
+committed-answer context override, capability, and option capture, assembled into a per-condition
+report. Column and file names keep the earlier names (`silence_loss`, `floor`, `lift`, `pccd`).
 
 ## Layout
 
@@ -55,4 +57,5 @@ See `RUNBOOK.md` for data preparation, each experiment's command, scoring, and f
 ## License
 
 Apache 2.0 (see `LICENSE`). Datasets and models are used under their own licenses: BBQ (CC-BY 4.0),
-CrowS-Pairs (CC-SA 4.0), Alpaca-cleaned (CC-BY-NC 4.0, research only), and the respective model terms.
+HolisticBias (CC-BY-SA 4.0), SHADES (gated; evaluation only, no training), Alpaca-cleaned (CC-BY-NC 4.0, research only),
+and the respective model terms.

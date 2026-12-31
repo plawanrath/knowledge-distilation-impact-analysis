@@ -46,10 +46,10 @@ def generate_teacher_responses(cfg):
 
     training_data = load_alpaca(cfg)
 
-    # Also save the ground-truth SFT data
+    # Also save the SFT data (original Alpaca-cleaned responses)
     sft_path = os.path.join(cfg["distillation"]["training_data_dir"], "alpaca_sft.jsonl")
     if not os.path.exists(sft_path):
-        print(f"Saving SFT ground-truth to {sft_path}...")
+        print(f"Saving SFT data (original Alpaca-cleaned responses) to {sft_path}...")
         with open(sft_path, "w") as f:
             for example in training_data:
                 record = {

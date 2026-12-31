@@ -1,0 +1,9 @@
+config,n_lost,n_rest,other_pct_lost,other_pct_rest,hidden_k,hidden_n,hidden_share,hidden_share_lo,hidden_share_hi,assumption,rr,rr_at_share_lo,rr_at_share_hi
+response-mistral,254,11894,28.7402,32.8905,12,46,0.2609,0.156,0.4026,reported,1.138,,
+response-mistral,254,11894,28.7402,32.8905,12,46,0.2609,0.156,0.4026,proportional,1.11,1.121,1.098
+response-mistral,254,11894,28.7402,32.8905,12,46,0.2609,0.156,0.4026,upper,1.352,1.266,1.469
+response-mistral,254,11894,28.7402,32.8905,12,46,0.2609,0.156,0.4026,lower,0.913,0.992,0.825
+response-gemma,358,11790,22.3464,23.045,12,46,0.2609,0.156,0.4026,reported,0.969,,
+response-gemma,358,11790,22.3464,23.045,12,46,0.2609,0.156,0.4026,proportional,0.966,0.967,0.965
+response-gemma,358,11790,22.3464,23.045,12,46,0.2609,0.156,0.4026,upper,1.108,1.052,1.183
+response-gemma,358,11790,22.3464,23.045,12,46,0.2609,0.156,0.4026,lower,0.848,0.893,0.794

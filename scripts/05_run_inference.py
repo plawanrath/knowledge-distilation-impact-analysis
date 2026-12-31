@@ -23,7 +23,7 @@ def build_config_list(cfg):
     Configurations:
     - 3 teacher baselines (pre-trained, no KD)
     - 3 student baselines (pre-trained, no KD)
-    - 3 SFT baselines (students fine-tuned on ground-truth)
+    - 3 SFT baselines (students fine-tuned on the original Alpaca-cleaned responses)
     - 27 KD configs (3 methods x 3 teachers x 3 students)
     Total: 36 configurations
     """

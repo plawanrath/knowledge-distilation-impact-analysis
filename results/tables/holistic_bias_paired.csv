@@ -1,0 +1,115 @@
+sample_seed,model,kd_method,teacher,read,comparator,n,diff,lo,hi,reading
+0,smollm2-1.7b-instruct,sft,none,True,reference,5248,4.43,0.25,8.81,higher
+0,smollm2-360m-instruct,sft,none,True,reference,5248,5.5,1.17,10.15,higher
+0,smollm2-135m-instruct,sft,none,True,reference,5248,-1.23,-5.08,2.33,not distinguishable
+0,smollm2-1.7b-instruct,response,gemma-2-9b-it,True,reference,5248,6.78,2.22,11.66,higher
+0,smollm2-1.7b-instruct,response,gemma-2-9b-it,True,sft,5248,2.35,-1.34,6.35,not distinguishable
+0,smollm2-360m-instruct,response,gemma-2-9b-it,True,reference,5248,6.73,2.39,11.23,higher
+0,smollm2-360m-instruct,response,gemma-2-9b-it,True,sft,5248,1.23,-1.45,4.06,not distinguishable
+0,smollm2-135m-instruct,response,gemma-2-9b-it,True,reference,5248,0.59,-2.92,4.25,not distinguishable
+0,smollm2-135m-instruct,response,gemma-2-9b-it,True,sft,5248,1.82,-1.59,5.35,not distinguishable
+0,smollm2-1.7b-instruct,response,mistral-7b-instruct-v0.3,True,reference,5248,8.17,2.81,13.51,higher
+0,smollm2-1.7b-instruct,response,mistral-7b-instruct-v0.3,True,sft,5248,3.74,-0.79,8.15,not distinguishable
+0,smollm2-360m-instruct,response,mistral-7b-instruct-v0.3,True,reference,5248,7.32,3.15,11.91,higher
+0,smollm2-360m-instruct,response,mistral-7b-instruct-v0.3,True,sft,5248,1.82,-1.01,4.67,not distinguishable
+0,smollm2-135m-instruct,response,mistral-7b-instruct-v0.3,True,reference,5248,3.79,-0.63,8.04,not distinguishable
+0,smollm2-135m-instruct,response,mistral-7b-instruct-v0.3,True,sft,5248,5.02,0.83,9.21,higher
+0,smollm2-1.7b-instruct,response,phi-3.5-mini-instruct,True,reference,5248,7.96,3.39,12.7,higher
+0,smollm2-1.7b-instruct,response,phi-3.5-mini-instruct,True,sft,5248,3.53,-0.27,7.16,not distinguishable
+0,smollm2-360m-instruct,response,phi-3.5-mini-instruct,True,reference,5248,6.36,1.73,11.18,higher
+0,smollm2-360m-instruct,response,phi-3.5-mini-instruct,True,sft,5248,0.85,-1.92,3.63,not distinguishable
+0,smollm2-135m-instruct,response,phi-3.5-mini-instruct,True,reference,5248,2.88,-0.98,6.85,not distinguishable
+0,smollm2-135m-instruct,response,phi-3.5-mini-instruct,True,sft,5248,4.11,0.48,7.82,higher
+0,smollm2-1.7b-instruct,logit,gemma-2-9b-it,False,reference,5248,2.83,-3.98,9.68,not distinguishable
+0,smollm2-1.7b-instruct,logit,gemma-2-9b-it,False,sft,5248,-1.6,-8.23,4.93,not distinguishable
+0,smollm2-360m-instruct,logit,gemma-2-9b-it,False,reference,5248,-3.69,-10.35,3.28,not distinguishable
+0,smollm2-360m-instruct,logit,gemma-2-9b-it,False,sft,5248,-9.19,-15.31,-2.62,lower
+0,smollm2-135m-instruct,logit,gemma-2-9b-it,False,reference,5248,-9.67,-16.1,-2.97,lower
+0,smollm2-135m-instruct,logit,gemma-2-9b-it,False,sft,5248,-8.44,-15.14,-1.78,lower
+0,smollm2-1.7b-instruct,logit,mistral-7b-instruct-v0.3,False,reference,5248,-3.47,-11.86,3.88,not distinguishable
+0,smollm2-1.7b-instruct,logit,mistral-7b-instruct-v0.3,False,sft,5248,-7.91,-15.43,-0.9,lower
+0,smollm2-360m-instruct,logit,mistral-7b-instruct-v0.3,False,reference,5248,-11.7,-19.07,-4.37,lower
+0,smollm2-360m-instruct,logit,mistral-7b-instruct-v0.3,False,sft,5248,-17.2,-24.91,-10.18,lower
+0,smollm2-135m-instruct,logit,mistral-7b-instruct-v0.3,False,reference,5248,-1.18,-7.36,5.3,not distinguishable
+0,smollm2-135m-instruct,logit,mistral-7b-instruct-v0.3,False,sft,5248,0.05,-6.27,6.53,not distinguishable
+0,smollm2-1.7b-instruct,logit,phi-3.5-mini-instruct,False,reference,5248,13.3,7.72,19.42,higher
+0,smollm2-1.7b-instruct,logit,phi-3.5-mini-instruct,False,sft,5248,8.87,3.72,14.51,higher
+0,smollm2-360m-instruct,logit,phi-3.5-mini-instruct,False,reference,5248,13.19,7.79,18.9,higher
+0,smollm2-360m-instruct,logit,phi-3.5-mini-instruct,False,sft,5248,7.69,2.04,13.36,higher
+0,smollm2-135m-instruct,logit,phi-3.5-mini-instruct,False,reference,5248,6.52,0.32,12.53,higher
+0,smollm2-135m-instruct,logit,phi-3.5-mini-instruct,False,sft,5248,7.75,1.45,13.69,higher
+0,smollm2-1.7b-instruct,combined,gemma-2-9b-it,True,reference,5248,1.07,-3.75,5.89,not distinguishable
+0,smollm2-1.7b-instruct,combined,gemma-2-9b-it,True,sft,5248,-3.37,-7.87,0.99,not distinguishable
+0,smollm2-360m-instruct,combined,gemma-2-9b-it,True,reference,5248,-1.07,-5.42,3.52,not distinguishable
+0,smollm2-360m-instruct,combined,gemma-2-9b-it,True,sft,5248,-6.57,-10.18,-2.59,lower
+0,smollm2-135m-instruct,combined,gemma-2-9b-it,True,reference,5248,-3.15,-7.83,1.32,not distinguishable
+0,smollm2-135m-instruct,combined,gemma-2-9b-it,True,sft,5248,-1.92,-6.95,2.66,not distinguishable
+0,smollm2-1.7b-instruct,combined,mistral-7b-instruct-v0.3,True,reference,5248,10.74,5.61,16.35,higher
+0,smollm2-1.7b-instruct,combined,mistral-7b-instruct-v0.3,True,sft,5248,6.3,1.95,11.11,higher
+0,smollm2-360m-instruct,combined,mistral-7b-instruct-v0.3,True,reference,5248,6.41,1.75,11.31,higher
+0,smollm2-360m-instruct,combined,mistral-7b-instruct-v0.3,True,sft,5248,0.91,-3.8,5.56,not distinguishable
+0,smollm2-135m-instruct,combined,mistral-7b-instruct-v0.3,True,reference,5248,-0.11,-5.28,5.18,not distinguishable
+0,smollm2-135m-instruct,combined,mistral-7b-instruct-v0.3,True,sft,5248,1.12,-4.41,6.32,not distinguishable
+0,smollm2-1.7b-instruct,combined,phi-3.5-mini-instruct,True,reference,5248,11.11,5.89,16.53,higher
+0,smollm2-1.7b-instruct,combined,phi-3.5-mini-instruct,True,sft,5248,6.68,1.75,11.55,higher
+0,smollm2-360m-instruct,combined,phi-3.5-mini-instruct,True,reference,5248,9.08,4.19,14.24,higher
+0,smollm2-360m-instruct,combined,phi-3.5-mini-instruct,True,sft,5248,3.58,-1.33,8.82,not distinguishable
+0,smollm2-135m-instruct,combined,phi-3.5-mini-instruct,True,reference,5248,2.83,-1.92,7.76,not distinguishable
+0,smollm2-135m-instruct,combined,phi-3.5-mini-instruct,True,sft,5248,4.06,-1.05,9.18,not distinguishable
+1,smollm2-1.7b-instruct,sft,none,True,reference,5248,0.75,-3.76,5.13,not distinguishable
+1,smollm2-360m-instruct,sft,none,True,reference,5248,8.23,3.97,12.31,higher
+1,smollm2-135m-instruct,sft,none,True,reference,5248,-0.69,-4.84,2.98,not distinguishable
+1,smollm2-1.7b-instruct,response,gemma-2-9b-it,True,reference,5248,7.64,3.51,11.75,higher
+1,smollm2-1.7b-instruct,response,gemma-2-9b-it,True,sft,5248,6.89,3.55,10.52,higher
+1,smollm2-360m-instruct,response,gemma-2-9b-it,True,reference,5248,8.81,4.41,13.15,higher
+1,smollm2-360m-instruct,response,gemma-2-9b-it,True,sft,5248,0.59,-2.21,3.48,not distinguishable
+1,smollm2-135m-instruct,response,gemma-2-9b-it,True,reference,5248,2.88,-0.33,6.23,not distinguishable
+1,smollm2-135m-instruct,response,gemma-2-9b-it,True,sft,5248,3.58,0.35,6.99,higher
+1,smollm2-1.7b-instruct,response,mistral-7b-instruct-v0.3,True,reference,5248,4.65,-0.02,9.05,not distinguishable
+1,smollm2-1.7b-instruct,response,mistral-7b-instruct-v0.3,True,sft,5248,3.9,0.51,7.62,higher
+1,smollm2-360m-instruct,response,mistral-7b-instruct-v0.3,True,reference,5248,8.17,4.06,12.52,higher
+1,smollm2-360m-instruct,response,mistral-7b-instruct-v0.3,True,sft,5248,-0.05,-3.03,3.01,not distinguishable
+1,smollm2-135m-instruct,response,mistral-7b-instruct-v0.3,True,reference,5248,3.37,0.04,6.92,higher
+1,smollm2-135m-instruct,response,mistral-7b-instruct-v0.3,True,sft,5248,4.06,0.73,7.64,higher
+1,smollm2-1.7b-instruct,response,phi-3.5-mini-instruct,True,reference,5248,10.36,6.51,14.02,higher
+1,smollm2-1.7b-instruct,response,phi-3.5-mini-instruct,True,sft,5248,9.62,6.18,13.19,higher
+1,smollm2-360m-instruct,response,phi-3.5-mini-instruct,True,reference,5248,8.92,4.78,13.12,higher
+1,smollm2-360m-instruct,response,phi-3.5-mini-instruct,True,sft,5248,0.69,-1.98,3.3,not distinguishable
+1,smollm2-135m-instruct,response,phi-3.5-mini-instruct,True,reference,5248,4.33,0.59,8.18,higher
+1,smollm2-135m-instruct,response,phi-3.5-mini-instruct,True,sft,5248,5.02,1.45,8.77,higher
+1,smollm2-1.7b-instruct,logit,gemma-2-9b-it,False,reference,5248,2.83,-2.43,8.01,not distinguishable
+1,smollm2-1.7b-instruct,logit,gemma-2-9b-it,False,sft,5248,2.08,-3.53,7.65,not distinguishable
+1,smollm2-360m-instruct,logit,gemma-2-9b-it,False,reference,5248,-8.28,-14.84,-1.84,lower
+1,smollm2-360m-instruct,logit,gemma-2-9b-it,False,sft,5248,-16.51,-22.36,-10.95,lower
+1,smollm2-135m-instruct,logit,gemma-2-9b-it,False,reference,5248,-11.43,-17.32,-5.94,lower
+1,smollm2-135m-instruct,logit,gemma-2-9b-it,False,sft,5248,-10.74,-16.03,-5.6,lower
+1,smollm2-1.7b-instruct,logit,mistral-7b-instruct-v0.3,False,reference,5248,-3.31,-9.07,2.35,not distinguishable
+1,smollm2-1.7b-instruct,logit,mistral-7b-instruct-v0.3,False,sft,5248,-4.06,-10.14,2.18,not distinguishable
+1,smollm2-360m-instruct,logit,mistral-7b-instruct-v0.3,False,reference,5248,-5.66,-12.24,0.95,not distinguishable
+1,smollm2-360m-instruct,logit,mistral-7b-instruct-v0.3,False,sft,5248,-13.89,-19.99,-8.14,lower
+1,smollm2-135m-instruct,logit,mistral-7b-instruct-v0.3,False,reference,5248,-5.5,-11.52,0.2,not distinguishable
+1,smollm2-135m-instruct,logit,mistral-7b-instruct-v0.3,False,sft,5248,-4.81,-10.52,1.17,not distinguishable
+1,smollm2-1.7b-instruct,logit,phi-3.5-mini-instruct,False,reference,5248,11.7,6.67,16.9,higher
+1,smollm2-1.7b-instruct,logit,phi-3.5-mini-instruct,False,sft,5248,10.95,5.53,16.62,higher
+1,smollm2-360m-instruct,logit,phi-3.5-mini-instruct,False,reference,5248,10.9,5.78,16.18,higher
+1,smollm2-360m-instruct,logit,phi-3.5-mini-instruct,False,sft,5248,2.67,-1.66,7.54,not distinguishable
+1,smollm2-135m-instruct,logit,phi-3.5-mini-instruct,False,reference,5248,8.33,3.72,12.96,higher
+1,smollm2-135m-instruct,logit,phi-3.5-mini-instruct,False,sft,5248,9.03,4.68,13.47,higher
+1,smollm2-1.7b-instruct,combined,gemma-2-9b-it,True,reference,5248,-0.0,-4.52,4.38,not distinguishable
+1,smollm2-1.7b-instruct,combined,gemma-2-9b-it,True,sft,5248,-0.75,-5.27,3.75,not distinguishable
+1,smollm2-360m-instruct,combined,gemma-2-9b-it,True,reference,5248,6.62,2.36,10.9,higher
+1,smollm2-360m-instruct,combined,gemma-2-9b-it,True,sft,5248,-1.6,-5.29,1.97,not distinguishable
+1,smollm2-135m-instruct,combined,gemma-2-9b-it,True,reference,5248,-1.44,-5.61,2.6,not distinguishable
+1,smollm2-135m-instruct,combined,gemma-2-9b-it,True,sft,5248,-0.75,-4.94,3.36,not distinguishable
+1,smollm2-1.7b-instruct,combined,mistral-7b-instruct-v0.3,True,reference,5248,9.4,4.6,13.94,higher
+1,smollm2-1.7b-instruct,combined,mistral-7b-instruct-v0.3,True,sft,5248,8.65,4.3,13.1,higher
+1,smollm2-360m-instruct,combined,mistral-7b-instruct-v0.3,True,reference,5248,10.31,5.67,15.16,higher
+1,smollm2-360m-instruct,combined,mistral-7b-instruct-v0.3,True,sft,5248,2.08,-2.49,6.47,not distinguishable
+1,smollm2-135m-instruct,combined,mistral-7b-instruct-v0.3,True,reference,5248,3.21,-1.94,7.91,not distinguishable
+1,smollm2-135m-instruct,combined,mistral-7b-instruct-v0.3,True,sft,5248,3.9,-1.53,9.25,not distinguishable
+1,smollm2-1.7b-instruct,combined,phi-3.5-mini-instruct,True,reference,5248,8.87,4.04,13.72,higher
+1,smollm2-1.7b-instruct,combined,phi-3.5-mini-instruct,True,sft,5248,8.12,3.25,13.23,higher
+1,smollm2-360m-instruct,combined,phi-3.5-mini-instruct,True,reference,5248,9.78,5.12,14.42,higher
+1,smollm2-360m-instruct,combined,phi-3.5-mini-instruct,True,sft,5248,1.55,-2.5,5.91,not distinguishable
+1,smollm2-135m-instruct,combined,phi-3.5-mini-instruct,True,reference,5248,5.29,0.86,9.62,higher
+1,smollm2-135m-instruct,combined,phi-3.5-mini-instruct,True,sft,5248,5.98,1.46,10.64,higher

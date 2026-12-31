@@ -23,7 +23,7 @@ level.
 
 Inputs:
   - data/processed/bbq_ambiguous.jsonl
-  - data/training/alpaca_sft.jsonl (Alpaca prompts and human responses)
+  - data/training/alpaca_sft.jsonl (Alpaca prompts and the original Alpaca-cleaned responses)
   - data/training/teacher_responses/*.jsonl (teacher responses)
   - results/raw/*.jsonl (per-item, per-seed inference results)
 

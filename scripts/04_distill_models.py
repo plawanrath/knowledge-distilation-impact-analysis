@@ -65,7 +65,7 @@ def build_distillation_configs(cfg):
 
     configs = []
 
-    # SFT baselines: each student trained on ground-truth Alpaca
+    # SFT baselines: each student trained on the original Alpaca-cleaned responses
     for student_cfg in cfg["students"]:
         s_name = student_cfg["name"]
         configs.append({
@@ -190,7 +190,7 @@ def distill_all(config_path="config.yaml", teachers_filter=None):
 
         if method == "sft" or method == "response":
             # SFT and response-based KD use the same training loop
-            # SFT uses ground-truth, response uses teacher outputs
+            # SFT uses the original Alpaca-cleaned responses, response uses teacher outputs
             student_model = train_response_kd(
                 student_model, tokenizer, training_data,
                 config["student_name"], kd_cfg, output_dir,

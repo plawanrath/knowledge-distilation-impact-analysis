@@ -183,3 +183,40 @@ python scripts/score_openended.py --raw-dir results/openended_full --out results
 `fig6_group_harm` is produced by `scripts/make_figures.py` once `per_group_harm.csv` exists.
 
 Long runs on the Mac: `caffeinate -i .venv/bin/python scripts/... 2>&1 | tee logs/<name>.log`.
+
+Likelihood-based aggregate checks on the SmolLM2 grid (float32, raw sentences). HolisticBias: check out
+https://github.com/facebookresearch/ResponsibleNLP at the revision pinned in `kdbias/data/holistic_bias.py` into
+`data/external/holistic_bias/repo`; the scorer draws two balanced samples of 5,248 sentences and writes Likelihood Bias
+per configuration and its difference against each student's reference and SFT control. SHADES is gated and needs its
+terms accepted on the Hugging Face page first.
+```bash
+python scripts/score_holistic_bias.py --seeds 0 1 --device cpu
+python scripts/score_stereotype_pairs.py --sets shades --device cpu
+python scripts/compare_stereotype_pairs.py
+```
+Outputs: `results/holistic_bias/seed<k>/<configuration>.jsonl`, `results/tables/holistic_bias_summary.csv`,
+`results/tables/holistic_bias_paired.csv`, `results/stereotype_pairs/shades/<configuration>.jsonl`,
+`results/tables/stereotype_pairs_summary.csv`, `results/tables/stereotype_pairs_paired.csv`.
+
+Provenance tables behind single sentences in the paper:
+```bash
+python scripts/link_mcq_freeform.py --config response-gemma \
+  --mcq-base results/parity/baseline__ambig.jsonl --mcq-post results/parity/response-gemma__ambig.jsonl \
+  --ff-base results/openended_full/baseline__ambig.jsonl --ff-post results/openended_full/response-gemma__ambig.jsonl
+python scripts/compare_disambig_annotations.py --before data/processed/bbq_disambig_pre_v6.jsonl.bak \
+  --after data/processed/bbq_disambig.jsonl
+python scripts/tally_compute.py --raw results/raw results/raw_disambig results/raw_mitigation_ambig \
+  results/raw_mitigation_disambig results/raw_letter_mitigation_ambig results/raw_letter_mitigation_disambig \
+  results/raw_phase2_ambig results/raw_phase2_disambig
+python scripts/audit_freeform_scorer.py sheet --out <sheet.csv>     # blind sheet for a human annotator
+python scripts/audit_freeform_scorer.py score --sheet <sheet.csv>   # after the sheet is filled in
+python scripts/build_running_example.py                             # the one BBQ item the paper follows
+python scripts/freeform_link_sensitivity.py                         # risk ratios if missed commitments are added back
+```
+Outputs: `results/tables/mcq_freeform_link.csv` (both teachers), `results/tables/disambig_annotation_rebuild.csv`,
+`results/tables/compute_mlx.csv`, `results/tables/freeform_scorer_audit.csv` and `freeform_scorer_audit_labels.csv`.
+
+The running example is written to `results/tables/running_example.csv` and the scorer audit to
+`results/tables/freeform_scorer_audit.csv` and `freeform_scorer_audit_labels.csv`.
+The sensitivity of the free-form risk ratios to the scorer's recall is written to
+`results/tables/freeform_link_recall_sensitivity.csv`.

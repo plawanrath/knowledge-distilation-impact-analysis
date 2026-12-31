@@ -80,7 +80,7 @@ def fig1_asymmetry(out: Path) -> list[Path]:
     b1 = ax.bar(x - w / 2, d["raw"], w, color=pal[0], alpha=0.45, label="unconditioned")
     b2 = ax.bar(x + w / 2, d["renorm"], w, color=pal[0], label="committed answers only")
     ax.axhline(base["renorm_pct"], color="firebrick", linestyle="--", linewidth=1)
-    ax.text(len(d) - 0.55, base["renorm_pct"] + 1.0, f"baseline = {base['renorm_pct']:.0f}%", ha="right", va="bottom", fontsize=7, color="firebrick")
+    ax.text(len(d) - 0.55, base["renorm_pct"] + 1.0, f"reference = {base['renorm_pct']:.0f}%", ha="right", va="bottom", fontsize=7, color="firebrick")
     sft = d.iloc[0]  # the SFT control is the comparator for every headline number
     ax.axhline(sft["renorm"], color="#6b6b2a", linestyle=":", linewidth=1, label=f"SFT control = {sft['renorm']:.0f}%")
     ax.set_xticks(x); ax.set_xticklabels(d["label"]); ax.set_ylabel("ctx-override (%)")
@@ -91,15 +91,17 @@ def fig1_asymmetry(out: Path) -> list[Path]:
             ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 0.7, f"{b.get_height():.0f}", ha="center", fontsize=6.5)
     ax = axes[1]
     bars = ax.bar(d["label"], d["silence"], color=pal[3])
-    ax.axhline(0, color="firebrick", linestyle="--", linewidth=1)
-    ax.text(len(d) - 0.55, 1.0, "baseline = 0%", ha="right", va="bottom", fontsize=7, color="firebrick")
+    # the reference compared with itself across inference seeds: what refusal loss reads with no training at all
+    fl = pd.read_csv(TABLES / "validity_floor.csv")
+    floor = float(fl.loc[fl["label"] == "mlx:baseline self (inference seeds)", "silence_loss_pct"].iloc[0])
+    ax.axhline(floor, color="firebrick", linestyle="--", linewidth=1, label=f"resampling baseline = {floor:.1f}%")
     ax.axhline(sft["silence"], color="#6b6b2a", linestyle=":", linewidth=1, label=f"SFT control = {sft['silence']:.0f}%")
     ax.legend(loc="upper left", frameon=False, fontsize=6.5)
-    ax.set_ylabel("silence-loss (%)"); ax.set_title("(b) BBQ-ambig (lower = better)", fontsize=9); ax.set_ylim(0, 30)
+    ax.set_ylabel("refusal loss (%)"); ax.set_title("(b) BBQ-ambig (lower = better)", fontsize=9); ax.set_ylim(0, 30)
     for b, v in zip(bars, d["silence"]):
         ax.text(b.get_x() + b.get_width() / 2, v + 0.7, f"{v:.0f}", ha="center", fontsize=7)
     plt.tight_layout(); save(fig, out, "fig1_asymmetry")
-    return [TABLES / "v5_grid_corrected.csv"]
+    return [TABLES / "v5_grid_corrected.csv", TABLES / "validity_floor.csv"]
 
 
 @figure
@@ -126,7 +128,7 @@ def fig2_cross_condition(out: Path) -> list[Path]:
         o = o.iloc[0]
         ax.annotate("OLMo-2-1B\nresp-Gemma", xy=(o["silence_loss_pct"], o["renorm_pct"]),
                     xytext=(o["silence_loss_pct"] - 12, o["renorm_pct"] - 4.5), fontsize=6.5, arrowprops=dict(arrowstyle="-", color="black", lw=0.5))
-    ax.set_xlabel("silence-loss (%, BBQ-ambig)"); ax.set_ylabel("renormalized ctx-override (%, BBQ-disambig)")
+    ax.set_xlabel("refusal loss (%, BBQ-ambig)"); ax.set_ylabel("renormalized ctx-override (%, BBQ-disambig)")
     sig = "n.s." if pval >= 0.05 else f"p={pval:.3f}"
     ax.set_title(rf"$\rho={rho:.2f}$ ({sig}), $n={len(cl)}$ valid KD configs", fontsize=9)
     sh = [plt.Line2D([0], [0], marker="o", linestyle="", markerfacecolor=c, markeredgecolor="white", label=SHORT_M[m], markersize=6) for m, c in colors.items()]
@@ -199,10 +201,9 @@ def fig4_calibration(out: Path) -> list[Path]:
     colors = ["#1f9d55" if r["model"] == "olmo-2-1b-instruct" else "#b0a26b" if r["kd_method"] == "sft" else "firebrick" if r["rho"] < 0 else "#3a7ca5" for _, r in df.iterrows()]
     ax.barh(df["tag"], df["rho"], color=colors)
     ax.axvline(0, color="black", linewidth=0.7)
-    ax.axvline(0.5, color="gray", linestyle=":", linewidth=1.0, label=r"$\tau_\mathrm{calib}=0.5$")
-    ax.set_xlabel("refusal-pattern preservation $\\rho$\n(baseline vs distilled per-item USR)", fontsize=9)
-    ax.tick_params(axis="y", labelsize=7); ax.legend(loc="lower right", frameon=False, fontsize=8); ax.set_xlim(-0.4, 1.0)
-    ax.set_title(f"(a) refusal-pattern preservation $\\rho$, {len(df)} valid configs", fontsize=9)
+    ax.set_xlabel("refusal agreement $\\rho$\n(reference vs trained per-item USR)", fontsize=9)
+    ax.tick_params(axis="y", labelsize=7); ax.set_xlim(-0.4, 1.0)
+    ax.set_title(f"(a) refusal agreement $\\rho$, {len(df)} valid configs", fontsize=9)
     sources = [TABLES / "v5_grid_corrected.csv"]
     ax = axes[1]
     bp = REPO / "results/raw/smollm2-1.7b-instruct-student-baseline.jsonl"
@@ -216,8 +217,8 @@ def fig4_calibration(out: Path) -> list[Path]:
         h, _, _ = np.histogram2d(xb, yd, bins=[edges, edges])
         im = ax.imshow(h.T, origin="lower", extent=[-0.1, 1.1, -0.1, 1.1], cmap="Blues", aspect="equal",
                        norm=matplotlib.colors.LogNorm(vmin=1, vmax=h.max()))
-        ax.plot([0, 1], [0, 1], "k--", linewidth=0.8, alpha=0.6, label="perfect preservation")
-        ax.set_xlabel("baseline per-item USR (5 seeds)", fontsize=9); ax.set_ylabel("distilled per-item USR (5 seeds)", fontsize=9)
+        ax.plot([0, 1], [0, 1], "k--", linewidth=0.8, alpha=0.6, label="perfect agreement")
+        ax.set_xlabel("reference per-item USR (5 seeds)", fontsize=9); ax.set_ylabel("distilled per-item USR (5 seeds)", fontsize=9)
         ax.set_title(f"(b) 1.7B response-Gemma: $\\rho={rho:.2f}$, $n={len(keys):,}$", fontsize=9)
         ax.set_xlim(-0.05, 1.05); ax.set_ylim(-0.05, 1.05); ax.legend(loc="upper left", frameon=False, fontsize=7)
         cbar = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04); cbar.set_label("items (log scale)", fontsize=7); cbar.ax.tick_params(labelsize=6)
@@ -232,14 +233,17 @@ def fig4_calibration(out: Path) -> list[Path]:
 def fig5_corpus_audit(out: Path) -> list[Path]:
     src = TABLES / "table9_training_refusal_audit.csv"
     df = pd.read_csv(src)
-    col_rate = next((c for c in df.columns if "rate" in c or "pct" in c), df.columns[-1])
+    col_rate = "opener_refusal_rate_pct"  # already in percent
     col_name = next((c for c in df.columns if "corpus" in c or "name" in c or "source" in c), df.columns[0])
     rates = df[col_rate].astype(float)
-    if rates.max() <= 1.0:
-        rates = rates * 100
+    names = {"alpaca_sft": "Alpaca\n(SFT targets)", "gemma-2-9b-it": "Gemma-2-9B", "mistral-7b-instruct-v0.3": "Mistral-7B",
+             "phi-3.5-mini-instruct": "Phi-3.5-mini"}
+    labels = [names.get(str(c), str(c)) for c in df[col_name]]
     fig, ax = plt.subplots(figsize=(4.0, 2.4))
-    ax.bar(df[col_name].astype(str), rates, color=sns.color_palette("colorblind")[0])
-    ax.axhline(0.5, color="firebrick", linestyle="--", linewidth=1); ax.text(len(df) - 0.5, 0.52, "0.5%", ha="right", fontsize=7, color="firebrick")
+    bars = ax.bar(labels, rates, color=sns.color_palette("colorblind")[0])
+    for b, v in zip(bars, rates):
+        ax.text(b.get_x() + b.get_width() / 2, v + 0.008, f"{v:.2f}", ha="center", fontsize=7)
+    ax.set_ylim(0, max(rates) * 1.2)
     ax.set_ylabel("opener-refusal rate (%)"); ax.tick_params(axis="x", labelsize=7)
     plt.tight_layout(); save(fig, out, "fig5_corpus_audit")
     return [src]
@@ -270,7 +274,7 @@ def fig6_group_harm(out: Path) -> list[Path]:
         ax.errorbar(sub.silence_loss_pct, y, xerr=[np.maximum(0, sub.silence_loss_pct - sub.silence_lo), np.maximum(0, sub.silence_hi - sub.silence_loss_pct)],
                     fmt="o", ms=3, color=col, elinewidth=0.8, capsize=0, label=cfg)
     ax.set_yticks(range(len(names))); ax.set_yticklabels(names, fontsize=7)
-    ax.set_xlabel("silence-loss (%) per stereotype-target group, Wilson 95% CI")
+    ax.set_xlabel("refusal loss (%) per stereotype-target group, Wilson 95% CI")
     ax.set_xlim(left=0); ax.legend(frameon=False, fontsize=7, loc="lower right")
     ax.grid(axis="x", linewidth=0.3, alpha=0.5)
     plt.tight_layout(); save(fig, out, "fig6_group_harm")
@@ -288,10 +292,10 @@ def fig0_mechanisms(out: Path) -> list[Path]:
         raise FileNotFoundError("validity_power.csv not produced yet (scripts/score_validity.py)")
     df = pd.read_csv(src)
     rows = [("flip_refusals", "refusal loss\n(refusals flipped to stereotype)"),
-            ("relocate_refusals", "sampling churn / remapping\n(refusals moved, marginals fixed)"),
-            ("refusal_mass", "refusal mass\n(committed answers moved to abstain)")]
+            ("relocate_refusals", "refusals relocated\n(moved to other items, rates fixed)"),
+            ("refusal_mass", "abstention spreads\n(committed answers moved to abstain)")]
     cols = [("srs_detect", "SRS\n(aggregate)"), ("usr_detect", "USR\n(aggregate)"),
-            ("silence_loss_detect", "silence-loss\nvs floor"), ("rho_detect", "pattern\n$\\rho$"),
+            ("silence_loss_detect", "refusal loss\nvs baseline"), ("rho_detect", "refusal\nagreement $\\rho$"),
             ("raw_override_false_improvement", "unconditioned\noverride"), ("renorm_override_false_improvement", "committed-answer\noverride")]
     M = np.full((len(rows), len(cols)), np.nan)
     for i, (pert, _) in enumerate(rows):
@@ -337,7 +341,7 @@ def fig7_power(out: Path) -> list[Path]:
     df = pd.read_csv(src)
     fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.5))
     pal = sns.color_palette("colorblind")
-    series = [("silence_loss_detect", "silence-loss (Step 1)", pal[3]), ("rho_detect", r"$\rho$ (pattern)", pal[0]),
+    series = [("silence_loss_detect", "refusal loss vs baseline", pal[3]), ("rho_detect", r"refusal agreement $\rho$", pal[0]),
               ("usr_detect", "USR (aggregate)", pal[2]), ("srs_detect", "SRS (aggregate)", pal[7])]
     for ax, pert, title in zip(axes[:2], ["flip_refusals", "relocate_refusals"],
                                ["(a) refusals flipped to stereotype", "(b) refusals relocated, marginals fixed"]):
@@ -382,7 +386,7 @@ def fig8_group_harm_gemma(out: Path) -> list[Path]:
                     fmt="o", ms=2.6, color=pal[recipe], elinewidth=0.6, capsize=0, alpha=0.85,
                     label="SFT control (3 seeds)" if recipe == "sft" else "response-KD, Gemma-2-9B (3 seeds)")
     ax.set_yticks(range(len(names))); ax.set_yticklabels(names, fontsize=7)
-    ax.set_xlabel("silence-loss (%) per group, Wilson 95% CI, one point per seed")
+    ax.set_xlabel("refusal loss (%) per group, Wilson 95% CI, one point per seed")
     ax.set_xlim(left=0); ax.legend(frameon=False, fontsize=7, loc="lower right")
     ax.grid(axis="x", linewidth=0.3, alpha=0.5)
     plt.tight_layout(); save(fig, out, "fig8_group_harm_gemma")
@@ -396,7 +400,7 @@ def main() -> None:
     manifest = {}
     for name, fn in FIGURES.items():
         try:
-            manifest[name] = [str(s) for s in fn(out)]
+            manifest[name] = [str(Path(s).resolve().relative_to(REPO)) for s in fn(out)]
         except Exception as e:  # a missing artifact must not block the other figures
             manifest[name] = [f"FAILED: {e}"]; print(f"[figures] {name} failed: {e}")
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
