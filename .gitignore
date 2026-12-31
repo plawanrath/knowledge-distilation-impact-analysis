@@ -30,6 +30,13 @@ outputs/
 !/results/tables/**
 !/results/*.md
 !/results/.gitkeep
+# ARC-Easy probe summaries (small; they back the ARC-Easy table). The per-record files stay ignored.
+!/results/arc_probe/
+/results/arc_probe/*
+!/results/arc_probe/arc_probe_summary.csv
+!/results/arc_probe_unknown/
+/results/arc_probe_unknown/*
+!/results/arc_probe_unknown/arc_probe_summary.csv
 # caches and logs
 __pycache__/
 *.pyc

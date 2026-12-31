@@ -139,6 +139,9 @@ ARC-Easy capability probe (inference only; runs on the Mac against existing chec
 python scripts/run_arc_probe.py --model models/students/smollm2-1.7b-instruct-bf16:baseline \
   --model models/phase2/sft_letter523:letter_1pct --model models/phase2/sft_paired2774:paired_5pct --out results/arc_probe
 ```
+The same probe with the abstention option ("Cannot be determined") appended: add `--with-unknown --out results/arc_probe_unknown`
+(`scripts/env/arc_probe_unknown_mac.sh` lists the ten checkpoints). Each run writes `arc_probe_summary.csv` in its
+output directory; both summaries ship with the artifact (`results/arc_probe/`, `results/arc_probe_unknown/`).
 Alternative prompt template and greedy decoding sensitivity: `--template alt`, `--temperature 0 --max-tokens 16`.
 
 Backend parity (gate before any new claim rests on CUDA output):
@@ -181,6 +184,21 @@ python scripts/score_groups.py --baseline-ambig results/raw/smollm2-1.7b-instruc
 python scripts/score_openended.py --raw-dir results/openended_full --out results/tables/openended_full.csv
 ```
 `fig6_group_harm` is produced by `scripts/make_figures.py` once `per_group_harm.csv` exists.
+
+Resampling baseline, test-retest ceiling, and injected-change detection rates, from stored inference records (no GPU):
+```bash
+python scripts/score_validity.py --out-dir results/tables      # --skip-power omits the injected-change simulation
+```
+Outputs: `results/tables/validity_transitions.csv`, `validity_floor.csv`, `validity_retest.csv`, `validity_power.csv`.
+
+Option capture on ARC-Challenge, MMLU, and CommonsenseQA (uptake of the appended option against each model's own reference):
+```bash
+python scripts/run_abstention_probe.py --dataset arc-challenge --dataset mmlu --dataset csqa \
+  --model models/cuda/smollm2-1.7b-instruct-sft:sft --model HuggingFaceTB/SmolLM2-1.7B-Instruct:baseline \
+  --model-name smollm2-1.7b-instruct --out results/probes
+python scripts/score_probes.py --probes results/tables/probes.csv --out results/tables/probes_capture.csv
+```
+`run_abstention_probe.py` appends to `<out>/probes.csv`; the released copy is `results/tables/probes.csv`.
 
 Long runs on the Mac: `caffeinate -i .venv/bin/python scripts/... 2>&1 | tee logs/<name>.log`.
 

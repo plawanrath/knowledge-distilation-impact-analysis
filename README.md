@@ -35,6 +35,10 @@ The numbered scripts under `scripts/` are the frozen reference pipeline: they ar
 not extended. New experiments use the `kdbias` package and the named entry points, which write the
 same record schema so both pipelines score with the same analysis code.
 
+Legacy, not used in the paper: `scripts/15_crowspairs_likelihood.py` and `results/tables/table15_crowspairs_summary.csv`
+are kept only as part of the frozen pipeline. CrowS-Pairs has documented validity problems, and the likelihood-based
+aggregate checks are HolisticBias and SHADES (`scripts/score_holistic_bias.py`, `scripts/score_stereotype_pairs.py`).
+
 ## Hardware
 
 Two backends behind one interface, selected by `--backend` or `KDBIAS_BACKEND`:
